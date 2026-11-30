@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light">
+<title>INGENARI | Sistematiza tus procesos · Cotizador inteligente</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiPjx0aXRsZT5JbmdlbmFyaTwvdGl0bGU+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTUiIGZpbGw9IiMwRjE3MkEiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMiAzMikgc2NhbGUoMC43MikgdHJhbnNsYXRlKC0zMi4wIC0yOS43NSkiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMyIDMyKSBza2V3WCgtMTIpIHRyYW5zbGF0ZSgtMzAgLTMyKSI+PHBhdGggZD0iTTEzLjUgMi41IFExNS4yMSAxMC4yOSAyMyAxMiBRMTUuMjEgMTMuNzEgMTMuNSAyMS41IFExMS43OSAxMy43MSA0IDEyIFExMS43OSAxMC4yOSAxMy41IDIuNVoiIGZpbGw9IiMwMEUwRjUiLz48cG9seWdvbiBwb2ludHM9IjE5LDI0IDMwLDI0IDUyLDU2IDQxLDU2IiBmaWxsPSIjMDBFMEY1IiBzdHJva2U9IiMwMEUwRjUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iOCwyNCAxOSwyNCAxOSw1NiA4LDU2IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iNDEsOCA1Miw4IDUyLDU2IDQxLDU2IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvZz48L2c+PC9zdmc+DQo=">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--navy:#102b46;--blue:#155c94;--ink:#15283c;--mute:#667788;--paper:#f3f6f9;--white:#fff;--line:#d9e2ea;--pale:#eff5fa;--good:#117453;--red:#ba3b39;--warning:#865d14;--shadow:0 6px 22px rgba(20,40,65,.055)}
+.hp-field{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}*{box-sizing:border-box}body{margin:0;background:var(--paper);font-family:Arial,Helvetica,sans-serif;color:var(--ink);font-size:14px;line-height:1.45}button,input,select,textarea{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.54}input,select,textarea{border:1px solid #cbd5df;background:white;border-radius:6px;min-height:37px;padding:8px 10px;color:var(--ink);width:100%;outline-offset:2px}textarea{min-height:73px;resize:vertical}.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:12}.bar{max-width:1460px;padding:13px 28px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{display:flex;align-items:center;gap:11px}.mark{height:39px;width:39px;border-radius:7px;background:var(--navy);color:#fff;font-size:22px;font-weight:800;display:flex;align-items:center;justify-content:center}.logo strong{font-size:18px;letter-spacing:1.2px}.logo small{display:block;color:var(--mute);font-size:10px}.nav{display:flex;gap:8px;align-items:center}.nav button{border:1px solid var(--line);background:white;padding:9px 14px;border-radius:6px;color:var(--navy);font-weight:700}.nav button.active{background:var(--navy);color:white;border-color:var(--navy)}.page{max-width:1460px;margin:auto;padding:24px 28px 66px}.eyebrow{font-size:11px;font-weight:800;color:var(--blue);letter-spacing:1.1px;text-transform:uppercase}.hero{display:flex;gap:25px;align-items:end;justify-content:space-between;margin-bottom:19px}.hero h1{margin:5px 0 7px;font-size:27px;letter-spacing:-.4px}.hero p{margin:0;color:var(--mute);max-width:850px;line-height:1.6}.meta{color:var(--mute);font-size:12px;text-align:right}.layout{display:grid;grid-template-columns:minmax(0,1fr) 375px;gap:18px;align-items:start}.card{background:#fff;border:1px solid var(--line);border-radius:9px;box-shadow:var(--shadow)}.cardhead{padding:19px 21px;border-bottom:1px solid var(--line)}.cardhead h2{font-size:16px;margin:0 0 5px}.cardhead p{color:var(--mute);font-size:12px;margin:0}.cardbody{padding:18px 20px}.searchline{display:flex;gap:8px}.searchline input{flex:1}.btn,.btn-primary,.btn-outline,.btn-danger{border:1px solid var(--line);background:#fff;border-radius:6px;padding:10px 13px;font-weight:700;color:var(--navy);white-space:normal}.btn-primary{background:var(--navy);border-color:var(--navy);color:#fff}.btn-outline{border-color:#b4c7d8;color:var(--navy)}.btn-danger{color:var(--red);border-color:#ebc5c3}.btn-small{padding:6px 10px;font-size:12px}.btn-wide{width:100%}.btn-row{display:flex;gap:8px;flex-wrap:wrap}.chips{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 8px}.chip{border:1px solid #d2dfeb;background:#f5f8fb;color:#3a526c;border-radius:4px;padding:7px 11px;font-size:12px;font-weight:700}.chip.active{background:#e0edf8;border-color:#8db8da;color:#125287}.system{border:1px solid var(--line);border-radius:7px;margin:10px 0;overflow:hidden}.systemhead{background:#f7f9fc;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 14px;border-bottom:1px solid var(--line)}.systemhead strong{display:block;font-size:14px}.systemhead small{color:var(--mute);font-size:11px}.systemhead button{border:1px solid #bbccdc;border-radius:5px;color:var(--blue);background:white;padding:6px 9px;font-size:12px}.process{display:flex;align-items:flex-start;gap:10px;padding:12px 14px;border-bottom:1px solid #ecf0f5}.process:last-child{border:0}.process input[type=checkbox]{flex:none;width:17px;height:17px;margin-top:2px;accent-color:var(--blue)}.process-main{flex:1;min-width:0}.process-main strong{display:block;font-size:12.5px}.process-main p{font-size:11px;line-height:1.5;color:var(--mute);margin:5px 0 0}.process-main small{font-size:10px;color:#778798}.process-price{color:var(--navy);font-size:12px;font-weight:700;white-space:nowrap}.quote{position:sticky;top:85px}.quote-head{background:var(--navy);padding:19px 20px;color:white;border-radius:8px 8px 0 0}.quote-head h2{font-size:18px;margin:4px 0}.quote-head small{color:#cbdcea}.field{display:block;margin-bottom:12px}.field>span{display:block;color:#526477;font-size:11px;font-weight:700;margin-bottom:5px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.subhead{font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:space-between;padding:9px 0;border-top:1px solid var(--line);margin-top:13px}.requester{position:relative;border:1px solid var(--line);background:#fbfcfd;padding:11px;margin:8px 0;border-radius:6px}.requester-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.requester-head strong{font-size:11px}.requester .field{margin-bottom:8px}.requester .grid2{gap:7px}.summary{margin:14px 0}.sumrow{display:flex;justify-content:space-between;gap:10px;padding:6px 0;color:#586b7d;font-size:12px}.sumrow strong{color:var(--ink)}.sumtotal{display:flex;justify-content:space-between;align-items:center;background:#eaf3f9;color:var(--navy);padding:13px;margin-top:9px;font-weight:800}.sumtotal strong{font-size:19px}.hint{font-size:11px;color:#66798b;line-height:1.6;margin:11px 0}.note{border-left:3px solid #e5b867;background:#fffaf0;padding:11px 12px;color:#695329;font-size:12px;line-height:1.5;margin:12px 0}.status{display:inline-flex;border-radius:4px;background:#eaf2f9;color:#194d78;padding:4px 7px;font-size:10px;font-weight:800}.status.ok{background:#e6f1f6;color:#175e6c}.status.warn{background:#fff2db;color:#805b16}.error{padding:10px 12px;background:#fff0ef;border:1px solid #f3c8c6;border-radius:5px;color:#a02e2d;font-size:12px;margin:8px 0}.success{padding:10px 12px;background:#ecf4f8;border:1px solid #b0e1eb;border-radius:5px;color:#145c6a;font-size:12px;margin:8px 0}.hide{display:none!important}.admin-layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:17px;align-items:start}.side{padding:12px;position:sticky;top:85px}.side button{display:block;text-align:left;border:0;background:transparent;border-radius:5px;padding:12px 12px;width:100%;margin:2px 0;font-weight:700;color:#405d78}.side button.active{background:var(--navy);color:white}.admin-main{min-width:0}.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 15px}.kpi{border:1px solid var(--line);border-radius:8px;background:white;padding:15px 17px}.kpi span{font-size:11px;color:var(--mute)}.kpi strong{display:block;font-size:21px;color:var(--navy);margin-top:5px}.toolhead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:15px 18px;border-bottom:1px solid var(--line)}.toolhead h2{margin:0;font-size:17px}.tablewrap{overflow:auto}.table{width:100%;border-collapse:collapse;min-width:740px}.table th{background:#eff4f8;color:#546b7d;font-size:11px;letter-spacing:.25px;text-align:left;padding:12px 10px}.table td{padding:11px 10px;border-bottom:1px solid #e9eef3;font-size:12px;vertical-align:top}.table tr:hover td{background:#fbfdff}.table td small{display:block;color:var(--mute)}.table input,.table select{min-height:31px;padding:6px;font-size:12px}.table .action{white-space:nowrap}.table .action button{padding:6px 9px}.detail{padding:18px}.detail .grid2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.detail h3{font-size:15px;margin:10px 0 7px}.detail .statements{font-size:12px;color:var(--mute)}.detail .line{border-bottom:1px solid #e7edf3;padding:11px 0;display:flex;align-items:center;gap:10px;justify-content:space-between}.detail .line input{max-width:140px}.detail .line small{color:var(--mute)}.edit-price{width:110px}.empty{padding:30px 18px;text-align:center;color:var(--mute);line-height:1.6}.login-wrap{max-width:510px;margin:25px auto}.login-wrap h2{margin:0 0 8px}.login-wrap p{color:var(--mute);line-height:1.6}.login-wrap .cardbody{padding:26px}.mini-info{font-size:11px;color:var(--mute)}.toolbar-actions{display:flex;gap:8px;flex-wrap:wrap}.separator{border:0;border-top:1px solid var(--line);margin:15px 0}.editor{padding:18px}.editor .rows{max-height:450px;overflow:auto}.required{color:#a62b2b}.flag{display:inline-block;font-size:10px;background:#eaf3f9;color:var(--blue);padding:2px 5px;border-radius:3px}.foot{font-size:11px;color:#8493a2;margin-top:20px;text-align:center}.noprint{}
+@media(max-width:1100px){.layout{grid-template-columns:minmax(0,1fr) 345px}.kpis{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:800px){.page{padding:19px 14px}.bar{padding:12px 14px}.logo small{max-width:175px}.layout,.admin-layout{grid-template-columns:1fr}.quote,.side{position:static}.hero{display:block}.hero .meta{text-align:left;margin-top:11px}.side{display:flex;overflow:auto}.side button{white-space:nowrap;width:auto}.nav button{padding:8px 9px;font-size:12px}.grid2{grid-template-columns:1fr}.detail .grid2{grid-template-columns:1fr}}
+@media(max-width:430px){.bar{display:block}.nav{margin-top:12px}.hero h1{font-size:22px}.sumtotal strong{font-size:17px}}
+@media print{.top,.noprint,.side,.catalogcol{display:none!important}.page{padding:0}.layout,.admin-layout{display:block}.quote{position:static;border:0;box-shadow:none}.quote-head{color:#000;background:white;padding:5px}.quote-head small{color:#555}.cardbody{padding:10px}.foot{display:none}.quote input,.quote textarea{border:0}.page>section:not(#client-view){display:none}}
+.sumrow-detail{font-size:12px;color:#1f6d7d}
+.cost-detail{margin:10px 0 9px;border:1px solid #d8e3e8;border-radius:8px;background:#f7fafb}
+.cost-detail summary{cursor:pointer;padding:11px 12px;font-size:11px;font-weight:800;color:#1d2c50}
+.cost-lines{padding:0 12px 10px;max-height:260px;overflow-y:auto}
+.cost-line{display:flex;gap:10px;justify-content:space-between;align-items:flex-start;padding:8px 0;border-top:1px solid #e0e5eb;font-size:11px;color:#394659}
+.cost-line span{flex:1}.cost-line strong{white-space:nowrap;color:#152039}
+.cost-platform{color:#086476}.quote-rule{margin:10px 0 0;font-size:10.5px;line-height:1.55;color:#55647a}
+.process-price{min-width:112px}.process-price b{display:block}.process-price small{display:block;font-size:9px;line-height:1.3;color:#788290;font-weight:500;margin-top:4px}
+
+.base-help{margin:10px 0 13px;border:1px solid #c0e7ef;border-radius:8px;background:#fff;overflow:hidden;font-size:11px;color:#415065}
+.base-help summary{cursor:pointer;padding:10px 11px;font-weight:800;color:#1c2b4e}
+.base-help>div{padding:0 11px 12px;line-height:1.65;color:#515c6c}
+.process-price{min-width:120px}
+@media(max-width:920px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.card{min-width:0}.systemhead,.process{min-width:0}.process-main{min-width:0;overflow-wrap:anywhere}.process-price{min-width:100px;white-space:normal;text-align:right}.quote .cardbody,.catalogcol .cardbody{min-width:0}.summary{min-width:0}}
+@media(max-width:450px){.process{gap:7px;padding:10px 8px}.process-price{min-width:88px;max-width:100px;font-size:10px}.systemhead{gap:5px;padding:10px}.systemhead button{max-width:110px}.sumrow{gap:6px}.sumrow span{min-width:0;overflow-wrap:anywhere}.sumrow strong{flex:none}.sumtotal{gap:8px}.sumtotal strong{font-size:17px}.base-help summary{font-size:10.5px}}
+</style>
+
+<style id="executive-design">
+:root{--navy:#131c33;--blue:#14697a;--ink:#15203b;--mute:#606b7b;--paper:#f4f7f8;--white:#fff;--line:#d9e2e7;--pale:#ecf3f6;--good:#117453;--red:#ae463d;--warning:#986522;--shadow:0 14px 44px rgba(21,32,57,.065);--accent:#82e1ed;--teal:#166b7c}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,Inter,"Segoe UI",Arial,sans-serif;background:linear-gradient(180deg,#eaf1f4 0,#f4f7f8 390px,#f5f6f8 100%);color:var(--ink);font-size:13.5px;line-height:1.52}
+input,textarea,select{border:1px solid #cad2dc;border-radius:11px;min-height:42px;padding:10px 12px;transition:border-color .18s,box-shadow .18s;background:#fff}
+input:focus,textarea:focus,select:focus{border-color:#177284;box-shadow:0 0 0 3px rgba(19,106,124,.12);outline:none}
+button:focus-visible,a:focus-visible{outline:3px solid #85d1e0;outline-offset:2px}
+button,.btn,.btn-primary,.btn-outline,.btn-danger{transition:transform .15s,background .15s,box-shadow .15s}
+button:hover:not(:disabled),.btn:hover:not(:disabled),.btn-primary:hover:not(:disabled),.btn-outline:hover:not(:disabled){filter:brightness(.975)}
+.btn-primary:hover:not(:disabled){transform:translateY(-1px);box-shadow:0 11px 28px rgba(24,36,65,.23)}
+.top{background:rgba(255,255,255,.97);backdrop-filter:blur(14px);border-bottom:1px solid #dce5e9;box-shadow:0 2px 18px rgba(24,37,66,.04)}
+.bar{max-width:1520px;padding:15px 29px}.logo{gap:12px}.mark{border-radius:13px;width:43px;height:43px;background:#141e37;font-size:25px;position:relative;box-shadow:0 6px 13px #193e4233}.mark-o{position:relative;z-index:1}.mark-dot{position:absolute;width:8px;height:8px;border-radius:50%;background:#83e1ed;right:6px;top:6px}
+.logo strong{font-size:20px;letter-spacing:1.5px;line-height:1.1}.logo small{font-size:10px;letter-spacing:.18px;margin-top:5px}
+.nav{gap:6px;padding:4px;border-radius:13px;background:#f3f6f8}.nav button{font-size:12px;border:0;border-radius:10px;padding:11px 16px;background:transparent}.nav button.active{background:#141e37;box-shadow:0 4px 13px #17353f26}
+.page{max-width:1520px;padding:28px 30px 70px}
+.hero{margin-bottom:19px}.hero-client{background:#131e36;min-height:290px;color:#fff;border-radius:22px;padding:35px 37px;align-items:center;overflow:hidden;position:relative;box-shadow:0 24px 50px #103a3821}
+.hero-client:after{content:"";position:absolute;right:14%;top:-150px;width:360px;height:360px;border:1px solid rgba(167,234,242,.08);border-radius:50%;pointer-events:none}
+.hero-content{max-width:725px;position:relative;z-index:1}.hero .eyebrow{color:#166b7c;font-size:10px;letter-spacing:1.4px}.hero-client .eyebrow{color:#9de7f1;display:flex;align-items:center;gap:9px}.pulse{width:8px;height:8px;background:#84e1ed;border-radius:50%;box-shadow:0 0 0 5px #dbef9c22}
+.hero-client h1{font-size:clamp(31px,3.4vw,46px);font-weight:800;letter-spacing:-1.45px;line-height:1.1;margin:16px 0 14px}.hero-client h1 span{color:#94e5f0}
+.hero-client p{color:#c1e8f0;line-height:1.72;font-size:13.5px;max-width:665px}.hero-actions{display:flex;align-items:center;gap:19px;flex-wrap:wrap;margin-top:23px}.hero-action{background:#8fe4ef;padding:11px 15px;border-radius:10px;text-decoration:none;color:#141f39;font-size:12px;font-weight:800}.hero-action span{font-size:17px;margin-left:12px}.hero-disclaimer{color:#b5e3ed;font-size:10.5px}
+.hero-art{width:335px;min-width:310px;position:relative;z-index:1;padding:22px 24px;background:rgba(255,255,255,.07);border:1px solid rgba(219,232,239,.17);border-radius:16px}
+.art-label{color:#acebf3;font-size:9px;letter-spacing:1px;font-weight:800;margin-bottom:16px}.art-legacy{display:grid;grid-template-columns:1fr 1fr;gap:8px}.art-legacy span{background:#1d6574;color:#dfe7eb;padding:9px 7px;border-radius:8px;font-size:10px;text-align:center}.art-legacy span:last-child{grid-column:1/3}.art-path{height:46px;position:relative;display:flex;justify-content:center;gap:32px}.art-path span{height:26px;width:1px;background:#a0dbe7;transform:rotate(0);opacity:.7}.art-path span:first-child{transform:rotate(-37deg)}.art-path span:last-child{transform:rotate(37deg)}.art-hub{background:#93e5f0;color:#15213c;border-radius:11px;padding:12px 16px;text-align:center}.art-hub strong{display:block;font-size:12px;letter-spacing:.5px}.art-hub small{font-size:10px}.art-foot{font-size:9.5px;color:#abdfea;margin-top:11px;text-align:center}
+.journey{display:flex;align-items:center;gap:14px;background:#fff;padding:18px 23px;border:1px solid var(--line);border-radius:17px;margin-bottom:14px;box-shadow:var(--shadow)}.journey-step{display:flex;align-items:center;flex:1;gap:12px}.journey-no{width:36px;height:36px;min-width:36px;border-radius:11px;background:#eef4f7;color:#115e6d;font-size:12px;font-weight:800;display:grid;place-items:center}.journey-step b{font-size:12px}.journey-step small{display:block;color:#707985;font-size:10px;margin-top:3px}.journey-sep{color:#b5becb;font-size:19px}
+.value-ribbon{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin-bottom:24px}.value-ribbon>div{display:flex;gap:13px;align-items:center;background:#f8fafb;padding:14px 19px;border:1px solid #dee7eb;border-radius:14px}.value-icon{width:35px;height:35px;min-width:35px;border-radius:11px;background:#e6eff3;color:#116475;display:grid;place-items:center;font-size:22px}.value-ribbon p{margin:0}.value-ribbon b{display:block;font-size:11.5px}.value-ribbon small{display:block;color:#707882;font-size:10.5px;line-height:1.5}
+.layout{grid-template-columns:minmax(0,1fr) 385px;gap:20px}.card{border-radius:17px;border-color:#dbe4e8;box-shadow:0 13px 37px rgba(21,32,59,.055)}.cardhead{padding:24px 26px;border-bottom:1px solid #e2e6ec}.catalog-stats{font-size:10.5px;color:#556780;margin-top:11px;font-weight:700}.header-kicker{font-size:10px;letter-spacing:1.25px;color:#196b7b;font-weight:800;margin-bottom:5px}.cardhead h2{font-size:21px;letter-spacing:-.55px;margin-bottom:6px}.cardhead p{font-size:12px;max-width:650px;line-height:1.58}.cardbody{padding:20px 24px}
+.searchline{gap:9px}.searchline input{background:#f7f9fa;border-color:#dee7eb;padding-left:14px}.btn,.btn-outline,.btn-danger{border-radius:10px}.btn-small{padding:8px 12px}.btn-primary{background:#16223e;border:1px solid #16223e;border-radius:11px;padding:13px 15px;font-size:12px;letter-spacing:.2px}.btn-outline{background:#f1f7fa;border-color:#9ad9e6;color:#1b294a}.button-arrow{margin-left:9px;font-size:16px;vertical-align:-1px}
+.chips{margin:18px 0 14px;gap:7px}.chip{border-radius:100px;padding:9px 13px;background:#f3f6f8;border:1px solid #dce7ec;font-size:11px;color:#424e60}.chip.active{background:#16223e;color:#fff;border-color:#16223e}
+.system{border-radius:12px;margin:12px 0 15px;border-color:#dbe5ea;box-shadow:0 1px 6px #2453490a}.systemhead{background:#f3f7f9;padding:16px 17px;border-color:#e1eaee}.systemhead strong{font-size:13.5px}.systemhead small{font-size:10px;margin-top:4px;display:block}.systemhead button{border:1px solid #a7dee9;color:#1f3056;border-radius:8px;padding:8px 11px;background:#fff;font-weight:700}
+.process{padding:14px 17px;gap:12px;align-items:start;transition:background .15s;border-color:#eff1f3}.process:hover{background:#f7fafb}.process:has(input:checked){background:#f0f6f9}.process input[type=checkbox]{accent-color:#116a7c;width:19px;height:19px;cursor:pointer}.process-main strong{font-size:12.5px;line-height:1.4}.process-main p{font-size:10.5px;line-height:1.57;color:#68717e}.process-main small{color:#858c96}.process-price{font-size:11.5px;color:#1b294a}
+.quote{top:90px;overflow:hidden}.quote-head{background:#16223d;border-radius:16px 16px 0 0;padding:24px 25px}.quote-kicker{display:flex;align-items:center;gap:8px;font-size:9px;letter-spacing:1.15px;color:#a8eaf3;font-weight:800}.live-dot{width:7px;height:7px;border-radius:50%;background:#92e5f0}.quote-head h2{font-size:21px;letter-spacing:-.45px;margin:7px 0 4px}.quote-head small{font-size:11px;color:#ade0ea}.quote .cardbody{padding:20px 22px}.field>span{font-size:11px;color:#424c5b}.subhead{font-size:11.5px;margin-top:18px;padding:13px 0}.requester{background:#f8fafb;border-radius:11px;border-color:#e0e5eb;padding:13px}.requester-head strong{font-size:11px}.summary{background:#f4f7f9;border-radius:14px;border:1px solid #e1eaee;padding:15px 16px;margin:17px 0}.summary-caption{font-size:10px;font-weight:800;letter-spacing:1.1px;color:#227788;margin-bottom:10px}.sumrow{font-size:11.5px;padding:7px 0}.sumrow strong{color:#17233e}.separator{border-color:#dce5e9}.sumtotal{background:#16223e;color:#fff;margin:13px -9px -8px;padding:16px 14px;border-radius:10px;gap:10px}.sumtotal strong{font-size:22px;color:#9ee7f1;white-space:nowrap}.sumtotal span{font-size:11px}.impact-preview{font-size:11px;background:#f7fafb;border:1px solid #e0e9ee;border-radius:12px;padding:12px 14px;margin:12px 0 16px;color:#4f5a69;line-height:1.55}.impact-preview b{display:block;color:#1b2a4c;margin-bottom:5px;font-size:11.5px}.impact-preview ul{margin:6px 0 1px;padding-left:17px}.impact-preview li{margin-bottom:3px}.note{background:#fff9ea;border-left:3px solid #d5ad65;border-radius:7px;padding:12px 13px;font-size:10.5px;margin:15px 0 3px}
+.hero-admin{background:linear-gradient(105deg,#ebf2f6,#f8fafb);border:1px solid #d7e3e9;border-radius:18px;padding:23px 27px;margin-bottom:20px}.hero-admin h1{font-size:29px;letter-spacing:-.5px}.hero-admin p{font-size:12px;max-width:670px}.hero-admin .meta{color:#6b7481;max-width:230px}
+.admin-layout{grid-template-columns:240px minmax(0,1fr);gap:18px}.side{padding:13px}.side button{padding:13px 14px;border-radius:10px;font-size:12px}.side button.active{background:#17233e}.kpis{gap:14px}.kpi{border:1px solid #dbe5ea;border-radius:14px;padding:18px 19px;box-shadow:var(--shadow)}.kpi strong{font-size:26px;color:#192645}.kpi span{color:#647080}.toolhead{padding:18px 22px}.toolhead h2{color:#16223d;font-size:17px}.table th{background:#eff5f8;color:#46556a}.table td{border-color:#edf2f4}.table tr:hover td{background:#f5f9fb}.login-wrap{margin:38px auto}.login-wrap .cardbody{padding:33px}.login-wrap .eyebrow{color:#196979}.login-wrap h2{font-size:24px}.status.ok{background:#dfecf2}.foot{font-size:11px;margin-top:28px;color:#7d8796}.foot b{color:#1a2849}.foot span{margin:0 6px}
+@media(max-width:1190px){.hero-art{width:290px;min-width:280px}.hero-client{padding:29px}.layout{grid-template-columns:minmax(0,1fr) 350px}.journey{padding:16px}}
+@media(max-width:920px){.hero-art{display:none}.hero-client{min-height:unset}.layout{grid-template-columns:1fr}.quote,.side{position:static}.journey{gap:8px}.journey-step{gap:7px}.value-ribbon{gap:8px}.value-ribbon>div{padding:12px}}
+@media(max-width:650px){.bar{flex-wrap:wrap;padding:12px 15px}.page{padding:15px 13px 47px}.nav{width:100%;justify-content:space-between}.nav button{flex:1;font-size:11px;padding:10px 6px}.nav #nav-logout{flex:0}.hero-client{padding:26px 23px;border-radius:17px}.hero-client h1{font-size:31px}.hero-client p{font-size:12px}.hero-actions{align-items:flex-start;flex-direction:column;gap:11px}.journey{display:grid;grid-template-columns:1fr;gap:9px;padding:15px 17px}.journey-sep{display:none}.journey-step{padding:3px}.journey-no{width:31px;height:31px;min-width:31px}.value-ribbon{grid-template-columns:1fr;gap:8px}.cardhead,.cardbody{padding:18px}.quote .cardbody{padding:18px}.systemhead{padding:13px 12px}.systemhead strong{font-size:12px}.systemhead button{font-size:10px;padding:6px}.process{padding:12px}.process-price{font-size:10.5px}.hero-admin{padding:20px}.hero-admin h1{font-size:23px}.kpi{padding:13px}.kpi strong{font-size:22px}.admin-layout{display:block}.side{display:flex;margin-bottom:15px;overflow-x:auto}.grid2{grid-template-columns:1fr}.sumtotal strong{font-size:19px}}
+@media print{.hero-client,.journey,.value-ribbon{display:none}.quote{border:none}.top{display:none}.page{padding:0}}
+
+/* Marca INGENARI: tinta #0F172A, cian #06B6D4 (fondo claro), cian claro #00E0F5 sobre #0B1220 */
+.brand-logo{height:34px;width:auto;display:block;flex:none}
+.brand-tag{display:block;color:var(--mute);font-size:10px;letter-spacing:.18px;padding-left:12px;border-left:1px solid var(--line);max-width:190px;line-height:1.35}
+.hero-client{background:#0B1220}
+.hero-client .eyebrow,.hero-client h1 span{color:#00E0F5}
+.hero-action{background:#00E0F5;color:#0F172A}
+.btn-primary{background:#0F172A;border-color:#0F172A}
+.quote-head{background:#0F172A}
+.process input[type=checkbox]{accent-color:#0891B2}
+h1,h2,h3,.hero-client h1,.quote-head h2{font-family:Manrope,Inter,"Segoe UI",Arial,sans-serif}
+@media(max-width:560px){.brand-tag{display:none}.brand-logo{height:30px}}
+</style>
+
+<style id="sistematizacion-design">
+html{scroll-behavior:smooth}
+.diagnosis-panel{margin-top:22px;overflow:hidden;border-radius:18px;box-shadow:0 8px 35px rgba(19,29,52,.07)}
+.diagnosis-header{display:flex;gap:22px;align-items:center;justify-content:space-between;background:#f1f6f8;padding:26px 30px;border-bottom:1px solid #dce5e9}
+.diagnosis-header h2{font-size:24px;letter-spacing:-.5px;margin:4px 0 8px;color:#17233e}
+.diagnosis-header p{margin:0;color:#535e6e;line-height:1.6;max-width:850px}
+.diagnosis-counter{flex:none;white-space:nowrap;background:white;color:#203159;padding:12px 15px;border:1px solid #aadfea;border-radius:10px;font-size:12px;font-weight:800}
+.diagnosis-examples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#dce5e9;border-bottom:1px solid #dce5e9}
+.diagnosis-examples>div{display:flex;flex-direction:column;gap:8px;background:#fff;padding:20px 25px}
+.diagnosis-examples b{font-size:11px;color:#106b7d;letter-spacing:1px}
+.diagnosis-examples span{color:#566171;font-size:12px;line-height:1.55}
+.diagnosis-toolbar{padding:19px 29px 10px;display:flex;justify-content:space-between;align-items:center;gap:10px;color:#586270;font-size:12px}
+.diagnosis-list{padding:0 29px 23px}
+.diag-card{border:1px solid #dce1e8;border-radius:11px;margin:11px 0;overflow:hidden;background:#fff}
+.diag-card[open]{border-color:#8fd5e3;box-shadow:0 5px 20px rgba(25,38,68,.055)}
+.diag-card summary{cursor:pointer;list-style:none;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:18px;background:#f8fafb}
+.diag-card summary::-webkit-details-marker{display:none}
+.diag-card summary::before{content:'+';font-size:20px;font-weight:300;color:#086476}
+.diag-card[open] summary::before{content:'−'}
+.diag-title{display:block;flex:1;min-width:0}
+.diag-title strong{display:block;color:#152039;font-size:13px}
+.diag-title small{display:block;color:#636e7d;font-size:11px;margin-top:4px}
+.diag-badge{flex:none;font-size:10px;border-radius:20px;padding:5px 9px;color:#77603b;background:#fff5dc;font-weight:800}
+.diag-badge.ready{color:#086476;background:#deebf2}
+.diag-content{padding:20px;display:grid;grid-template-columns:1fr 1fr;gap:17px 24px}
+.diag-col-head{font-size:11px;font-weight:800;color:#116070;letter-spacing:.75px;margin-bottom:8px}
+.diag-preview{border:1px dashed #a6dee9;background:#f2f7f9;border-radius:9px;padding:15px;color:#404c5e;font-size:12px;line-height:1.65}
+.diag-preview b{display:block;margin-bottom:5px;color:#192645}
+.diag-preview .system-badge{display:inline-block;font-size:10px;margin-top:10px;color:#16697a}
+.diag-controls{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.diag-controls .field{margin:0}
+.diag-controls .field:last-child{grid-column:1/-1}
+.diag-controls .field>span{font-size:11px}
+.diag-controls textarea{min-height:70px}
+.diag-note{grid-column:1/-1;margin:0;font-size:11px;color:#707781}
+.diagnosis-disclaimer{font-size:11px;color:#6e7784;line-height:1.6;padding:0 29px 23px;margin:0}
+.diag-jump{display:block;text-align:center;margin:11px 0;text-decoration:none}
+.diag-empty{padding:32px;text-align:center;color:#6e7681;background:#f8f9fa;border:1px dashed #ccd3dd;border-radius:10px}
+@media(max-width:760px){.diagnosis-header{display:block;padding:21px}.diagnosis-counter{display:inline-block;margin-top:15px}.diagnosis-examples{grid-template-columns:1fr}.diagnosis-examples>div{padding:14px 20px}.diagnosis-toolbar{padding:16px 18px 8px}.diagnosis-list{padding:0 17px 18px}.diag-content{grid-template-columns:1fr;padding:15px}.diag-controls{grid-template-columns:1fr}.diagnosis-disclaimer{padding:0 18px 20px}.diag-card summary{padding:12px}.diag-badge{white-space:nowrap}}
+@media print{.diagnosis-panel{display:none}}
+</style>
+<style id="precios-finales-integrados">
+.system-total-price{display:block!important;margin-top:6px!important;color:#203057!important;font-size:11px!important;line-height:1.4!important;font-weight:750!important}
+.process-price{min-width:155px!important;max-width:168px!important;text-align:right!important}
+.process-price b{font-size:13px!important;color:#192746!important}
+.process-price small{white-space:normal!important;color:#516074!important;font-size:10px!important}
+#selected-with-vat{color:#1e2e54;font-weight:800}
+@media(max-width:570px){.process-price{min-width:115px!important;max-width:125px!important}.process-price b{font-size:11.2px!important}.process-price small{font-size:9px!important}.system-total-price{font-size:10px!important}}
+.process-requires{display:block!important;margin-top:4px;color:#8a5a00!important;font-weight:700}
+</style>
+</head>
+<body>
+<header class="top"><div class="bar"><div class="logo"><svg id="brand-logo" class="brand-logo" role="img" aria-label="INGENARI" xmlns="http://www.w3.org/2000/svg" viewBox="-2.1 -3.5 218.6 66.5"><g transform="translate(32 32) skewX(-12) translate(-30 -32)"><path d="M13.5 2.5 Q15.21 10.29 23 12 Q15.21 13.71 13.5 21.5 Q11.79 13.71 4 12 Q11.79 10.29 13.5 2.5Z" fill="#06B6D4"/><polygon points="19,24 30,24 52,56 41,56" fill="#06B6D4" stroke="#06B6D4" stroke-width="2" stroke-linejoin="round"/><polygon points="8,24 19,24 19,56 8,56" fill="#0F172A" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/><polygon points="41,8 52,8 52,56 41,56" fill="#0F172A" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/></g><path d="M75.06 22.92V19.16H78.93V22.92ZM75.06 46.17V26.19H78.93V46.17Z M98.06 46.17V36.35Q98.06 35.18 97.86 33.95Q97.67 32.72 97.12 31.67Q96.58 30.61 95.59 29.96Q94.6 29.32 93 29.32Q91.97 29.32 91.04 29.66Q90.12 30 89.43 30.76Q88.73 31.52 88.33 32.76Q87.94 34 87.94 35.77L85.53 34.87Q85.53 32.15 86.55 30.07Q87.57 27.99 89.47 26.82Q91.38 25.65 94.08 25.65Q96.15 25.65 97.56 26.32Q98.96 26.99 99.84 28.07Q100.72 29.15 101.18 30.43Q101.64 31.7 101.81 32.92Q101.98 34.15 101.98 35.07V46.17ZM84.01 46.17V26.19H87.47V31.96H87.94V46.17Z M114.58 55.61Q112.97 55.61 111.46 55.11Q109.95 54.61 108.71 53.64Q107.47 52.66 106.66 51.24L110.23 49.43Q110.88 50.7 112.08 51.3Q113.28 51.89 114.61 51.89Q116.26 51.89 117.42 51.3Q118.59 50.72 119.19 49.56Q119.79 48.39 119.77 46.67V41.08H120.24V26.19H123.66V46.71Q123.66 47.5 123.6 48.22Q123.55 48.95 123.4 49.67Q122.97 51.68 121.78 53Q120.59 54.31 118.75 54.96Q116.91 55.61 114.58 55.61ZM114.28 46.73Q111.49 46.73 109.46 45.34Q107.43 43.95 106.33 41.56Q105.23 39.16 105.23 36.16Q105.23 33.15 106.34 30.77Q107.45 28.39 109.5 27.01Q111.54 25.64 114.35 25.64Q117.18 25.64 119.12 27.01Q121.05 28.39 122.04 30.78Q123.03 33.17 123.03 36.16Q123.03 39.16 122.03 41.55Q121.03 43.93 119.09 45.33Q117.15 46.73 114.28 46.73ZM114.82 43.23Q116.72 43.23 117.92 42.32Q119.13 41.42 119.68 39.83Q120.24 38.23 120.24 36.16Q120.24 34.09 119.67 32.5Q119.11 30.91 117.93 30.02Q116.76 29.13 114.95 29.13Q113.02 29.13 111.78 30.08Q110.54 31.02 109.94 32.61Q109.34 34.2 109.34 36.16Q109.34 38.14 109.94 39.74Q110.54 41.34 111.75 42.29Q112.97 43.23 114.82 43.23Z M137.26 46.73Q134.28 46.73 132.03 45.42Q129.78 44.12 128.53 41.78Q127.29 39.44 127.29 36.35Q127.29 33.07 128.52 30.67Q129.75 28.26 131.95 26.95Q134.15 25.64 137.07 25.64Q140.12 25.64 142.27 27.05Q144.42 28.47 145.48 31.08Q146.54 33.68 146.32 37.27H142.46V35.87Q142.42 32.39 141.13 30.72Q139.85 29.06 137.22 29.06Q134.32 29.06 132.85 30.89Q131.39 32.72 131.39 36.18Q131.39 39.47 132.85 41.28Q134.32 43.08 137.07 43.08Q138.88 43.08 140.21 42.26Q141.53 41.44 142.27 39.9L146.06 41.1Q144.9 43.78 142.53 45.26Q140.16 46.73 137.26 46.73ZM130.13 37.27V34.26H144.4V37.27Z M163.49 46.17V36.35Q163.49 35.18 163.3 33.95Q163.1 32.72 162.56 31.67Q162.01 30.61 161.02 29.96Q160.03 29.32 158.44 29.32Q157.4 29.32 156.48 29.66Q155.55 30 154.86 30.76Q154.17 31.52 153.77 32.76Q153.37 34 153.37 35.77L150.97 34.87Q150.97 32.15 151.98 30.07Q153 27.99 154.91 26.82Q156.81 25.65 159.51 25.65Q161.58 25.65 162.99 26.32Q164.4 26.99 165.28 28.07Q166.15 29.15 166.62 30.43Q167.08 31.7 167.25 32.92Q167.41 34.15 167.41 35.07V46.17ZM149.45 46.17V26.19H152.91V31.96H153.37V46.17Z M177.42 46.73Q175.2 46.73 173.7 45.9Q172.2 45.08 171.44 43.72Q170.67 42.36 170.67 40.73Q170.67 39.22 171.2 38.07Q171.74 36.92 172.8 36.12Q173.85 35.31 175.39 34.81Q176.72 34.42 178.4 34.13Q180.08 33.83 181.94 33.57Q183.8 33.31 185.63 33.05L184.23 33.83Q184.27 31.48 183.24 30.34Q182.21 29.21 179.71 29.21Q178.14 29.21 176.83 29.94Q175.51 30.67 175 32.35L171.39 31.24Q172.13 28.67 174.21 27.15Q176.29 25.64 179.75 25.64Q182.43 25.64 184.42 26.55Q186.41 27.47 187.34 29.45Q187.82 30.43 187.93 31.52Q188.04 32.61 188.04 33.87V46.17H184.62V41.6L185.28 42.19Q184.04 44.49 182.13 45.61Q180.21 46.73 177.42 46.73ZM178.1 43.56Q179.75 43.56 180.94 42.98Q182.12 42.4 182.84 41.49Q183.56 40.58 183.78 39.6Q184.1 38.72 184.15 37.61Q184.19 36.5 184.19 35.83L185.45 36.29Q183.62 36.57 182.12 36.79Q180.62 37.01 179.41 37.23Q178.2 37.44 177.25 37.73Q176.46 38.01 175.84 38.4Q175.22 38.79 174.86 39.34Q174.5 39.9 174.5 40.7Q174.5 41.47 174.89 42.13Q175.27 42.79 176.07 43.17Q176.87 43.56 178.1 43.56Z M192.41 46.17V26.19H195.85V31.04L195.37 30.41Q195.74 29.45 196.33 28.64Q196.92 27.84 197.7 27.32Q198.45 26.76 199.39 26.46Q200.32 26.15 201.3 26.09Q202.28 26.02 203.19 26.19V29.82Q202.21 29.56 201.02 29.67Q199.82 29.78 198.82 30.43Q197.88 31.04 197.34 31.91Q196.79 32.78 196.55 33.84Q196.31 34.9 196.31 36.09V46.17Z M206.63 22.92V19.16H210.5V22.92ZM206.63 46.17V26.19H210.5V46.17Z" fill="#0F172A"/></svg>
+<small class="brand-tag">Sistematización de procesos empresariales</small></div><nav class="nav"><button type="button" class="active" id="nav-client">Portal del cliente</button></nav></div></header>
+<main class="page">
+<section id="client-view">
+ <div class="hero hero-client"><div class="hero-content"><div class="eyebrow"><span class="pulse"></span> INGENARI · SISTEMATIZACIÓN EMPRESARIAL</div><h1>Convierte tareas manuales<br><span>en procesos digitales.</span></h1><p>INGENARI desarrolla sistemas que reemplazan pasos manuales, documentos dispersos y controles en Excel por flujos de trabajo definidos: registro, validación, aprobación, seguimiento y reportes. Selecciona tus procesos y describe cómo se realizan hoy; la proforma mostrará la transformación propuesta y su costo.</p><div class="hero-actions"><a class="hero-action" href="#catalog-section">Identificar procesos <span aria-hidden="true">→</span></a><span class="hero-disclaimer">Precios con IGV · la implementación base se cobra una sola vez</span></div></div><div class="hero-art" aria-hidden="true"><div class="art-label">DEL TRABAJO MANUAL AL FLUJO DIGITAL</div><div class="art-legacy"><span>Excel / Registro manual</span><span>Archivos separados</span><span>Seguimiento disperso</span></div><div class="art-path"><span></span><span></span><span></span></div><div class="art-hub"><strong>FLUJO DIGITAL</strong><small>Actividades · Validaciones · Evidencias</small></div><div class="art-foot">Control de acceso y trazabilidad según el alcance contratado</div></div></div>
+<div class="journey" aria-label="Cómo preparar la solicitud"><div class="journey-step"><span class="journey-no">01</span><div><b>Selecciona procesos</b><small>Identifica qué trabajo debe cambiar</small></div></div><div class="journey-sep">→</div><div class="journey-step"><span class="journey-no">02</span><div><b>Describe el trabajo actual</b><small>Excel, papel, correos o sistemas aislados</small></div></div><div class="journey-sep">→</div><div class="journey-step"><span class="journey-no">03</span><div><b>Obtén tu propuesta</b><small>Procesos a digitalizar y costo estimado</small></div></div></div>
+<div class="value-ribbon"><div><span class="value-icon">◎</span><p><b>Información única</b><small>Evita registrar dos veces un mismo dato.</small></p></div><div><span class="value-icon">▣</span><p><b>Flujos auditables</b><small>Define pasos, validaciones y responsables.</small></p></div><div><span class="value-icon">↗</span><p><b>Mejores decisiones</b><small>Consulta el estado real de las operaciones.</small></p></div></div>
+ <div class="layout">
+  <section class="card catalogcol" id="catalog-section"><div class="cardhead"><div class="header-kicker">ETAPA 01 · IDENTIFICACIÓN FUNCIONAL</div><h2>¿Qué procesos deseas sistematizar?</h2><p>Selecciona las actividades que hoy necesitan registro, control, autorizaciones o seguimiento. Después describe su situación actual: así el presupuesto se vincula a un cambio operativo verificable.</p><div class="catalog-stats" id="client-meta"></div></div><div class="cardbody"><div class="searchline"><input id="search" type="search" placeholder="Buscar procesos o sistemas..." aria-label="Buscar procesos"><button class="btn btn-small" id="clear-selected">Limpiar</button></div><div id="area-tabs" class="chips"></div><div id="catalog"></div></div></section>
+  <aside class="card quote"><div class="quote-head"><div class="quote-kicker"><span class="live-dot"></span> PRESUPUESTO MODULAR</div><h2>Tu alcance y presupuesto</h2><small>Precios con IGV por proceso; la implementación base figura aparte, una sola vez</small></div><div class="cardbody">
+    <label class="field"><span>Empresa / razón social <b class="required">*</b></span><input id="company" autocomplete="organization" maxlength="120" placeholder="Razón social de la empresa"></label>
+    <label class="field"><span>RUC de la empresa (opcional)</span><input id="ruc" maxlength="20" inputmode="numeric" placeholder="Número de RUC"></label>
+    <div class="subhead">Responsables de la solicitud <button id="add-person" class="btn btn-small">+ Añadir responsable</button></div><div id="people"></div>
+    <label class="field"><span>Comentarios / prioridades (opcional)</span><textarea id="notes" maxlength="600" placeholder="Procesos más urgentes, restricciones o necesidades específicas"></textarea></label>
+    <div id="client-errors" class="hide" role="alert"></div>
+    <div class="summary"><div class="summary-caption">INVERSIÓN ESTIMADA · IGV INCLUIDO</div><div class="sumrow"><span>Procesos empresariales seleccionados</span><strong id="count">0</strong></div><div class="sumrow"><span>Sistemas empresariales seleccionados</span><strong id="systems-count">0</strong></div><div class="sumrow"><span>Complementos opcionales</span><strong id="extra-count">0</strong></div><div class="sumrow"><span>Horas estimadas</span><strong id="hours-count">0 h</strong></div><hr class="separator"><div class="sumrow sumrow-detail"><span>Procesos y complementos (IGV incluido)</span><strong id="selected-with-vat">S/ 0.00</strong></div><div class="sumrow sumrow-detail"><span>Implementación base, una sola vez (IGV incluido)</span><strong id="platform-status">S/ 0.00</strong></div><details id="cost-detail" class="cost-detail"><summary>Ver precio por sistema (IGV incluido)</summary><div id="selected-breakdown" class="cost-lines" aria-live="polite"></div></details><details class="base-help"><summary>¿Qué es la implementación base?</summary><div>Es la base técnica común del proyecto: configuración, estructura de datos, usuarios, roles y permisos. Se cobra <b>una sola vez</b>, al seleccionar el primer proceso, y se muestra en su propia línea; no se repite al agregar más sistemas. Los complementos opcionales (acceso móvil, migración de datos) requieren al menos un proceso empresarial. Algunos procesos dependen de otros: al marcarlos se agregan también sus requisitos. Hosting, licencias, servicios externos y conexiones especiales no se incluyen automáticamente.</div></details><hr class="separator"><div class="sumrow"><span>Valor de venta de la propuesta (sin IGV)</span><strong id="subtotal">S/ 0.00</strong></div><div class="sumrow"><span>IGV (18 % aplicado una vez al valor de venta)</span><strong id="tax">S/ 0.00</strong></div><div class="sumtotal"><span>Precio final con IGV</span><strong id="total">S/ 0.00</strong></div><p class="quote-rule" id="cost-rule">El precio final suma los procesos, los complementos y la implementación base (una sola vez); el IGV se aplica una vez al valor de venta. El PDF desglosa los mismos conceptos; no se añade otro cargo al cerrar la proforma.</p></div>
+    <div class="impact-preview" id="impact-selected" aria-live="polite"></div>
+    <a class="btn-outline btn-wide diag-jump" href="#diagnosis-section">02 · Describir trabajo actual y prioridades ↗</a><button class="btn-primary btn-wide" id="client-pdf">Generar proforma PDF <span class="button-arrow">↗</span></button>
+    <button class="btn-outline btn-wide" id="client-submit" style="margin-top:7px">Enviar solicitud (exportar archivo JSON)</button>
+    <button class="btn btn-wide" id="client-email" style="margin-top:7px">Preparar correo para INGENARI</button>
+    <label class="hp-field" aria-hidden="true">No completar este campo<input id="hp-website" name="website" tabindex="-1" autocomplete="off"></label>
+    <div class="note"><b>Alcance por validar.</b> Las selecciones y el diagnóstico del cliente son el punto de partida. INGENARI levantará y aprobará las reglas del proceso antes de construirlo. Los datos de esta versión se guardan sin cifrado en el navegador: evite consignar información confidencial y comparta la solicitud mediante un canal autorizado.</div>
+  </div></aside>
+ </div>
+ <section id="diagnosis-section" class="diagnosis-panel card" aria-labelledby="diagnosis-title">
+   <div class="diagnosis-header"><div><div class="header-kicker">ETAPA 02 · LEVANTAMIENTO PRELIMINAR AS-IS → TO-BE</div><h2 id="diagnosis-title">¿Cómo trabajan hoy y qué debe cambiar?</h2><p>Por cada proceso elegido, indícanos cómo se ejecuta actualmente y cuál es su principal dificultad. INGENARI utilizará estos datos para diseñar y validar un flujo digital, no para replicar una hoja Excel dentro de una pantalla.</p></div><div class="diagnosis-counter" id="diagnosis-count">0 procesos descritos</div></div>
+   <div class="diagnosis-examples"><div><b>HOY · AS-IS</b><span>Registro repetido en Excel, seguimiento por correo o aprobaciones sin trazabilidad.</span></div><div><b>CAMBIO · TO-BE</b><span>Un flujo con formularios, reglas, estados, responsables, historial y reportes.</span></div><div><b>RESULTADO</b><span>Operaciones comprobables y menor dependencia de tareas manuales.</span></div></div>
+   <div class="diagnosis-toolbar"><span>Completa un diagnóstico básico de cada proceso seleccionado.</span><button type="button" class="btn btn-small" id="diag-collapse">Contraer todos</button></div>
+   <div id="diagnosis-list" class="diagnosis-list"></div>
+   <p class="diagnosis-disclaimer">Las situaciones de trabajo manual son declaradas por el cliente. El flujo futuro es una propuesta preliminar: automatizaciones, seguridad, integración y criterios de aceptación quedarán definidos en el análisis funcional contratado.</p>
+ </section>
+</section>
+
+<footer class="foot"><b>INGENARI</b> · Tecnología al servicio de tus procesos · Cotización modular y verificable <span>·</span> Catálogo <span class="catalog-version"></span> · Proforma referencial: el alcance final se valida en el levantamiento</footer>
+</main>
+
+<script>
+'use strict';
+const CATALOG={"kind":"sigma-cotizador-catalogo","schemaVersion":1,"version":"1.0.0","currency":"PEN","vatRate":0.18,"rateHour":40,"platformId":"P46","areas":[{"name":"Comercial","hours":640,"total":30208.0},{"name":"Logística e Inventarios","hours":552,"total":26054.4},{"name":"Administración y Finanzas","hours":744,"total":35116.8},{"name":"Servicio Técnico y Postventa","hours":132,"total":6230.4},{"name":"Recursos Humanos","hours":680,"total":32096.0},{"name":"Gestión Documental","hours":248,"total":11705.6},{"name":"Tecnología y Servicios Compartidos","hours":304,"total":14348.8}],"systems":[{"area":"Comercial","code":"S01","name":"Gestión Comercial y Ventas","hours":192,"total":9062.4},{"area":"Comercial","code":"S02","name":"Gestión de Alquileres","hours":224,"total":10572.8},{"area":"Comercial","code":"S08","name":"Licitaciones y Contratos Públicos","hours":224,"total":10572.8},{"area":"Logística e Inventarios","code":"S03","name":"Gestión de Inventarios y Almacenes","hours":328,"total":15481.6},{"area":"Logística e Inventarios","code":"S04","name":"Compras e Importaciones","hours":224,"total":10572.8},{"area":"Administración y Finanzas","code":"S05","name":"Facturación y Comprobantes Electrónicos","hours":296,"total":13971.2},{"area":"Administración y Finanzas","code":"S06","name":"Administración, Tesorería y Cobranzas","hours":192,"total":9062.4},{"area":"Administración y Finanzas","code":"S13","name":"Contabilidad y Libros Electrónicos","hours":256,"total":12083.2},{"area":"Servicio Técnico y Postventa","code":"S07","name":"Servicio Técnico, Garantías y Postventa","hours":132,"total":6230.4},{"area":"Recursos Humanos","code":"S09","name":"Control de Asistencia y Vacaciones","hours":224,"total":10572.8},{"area":"Recursos Humanos","code":"S10","name":"Planillas y Beneficios Laborales","hours":296,"total":13971.2},{"area":"Recursos Humanos","code":"S11","name":"Gestión de Actividades y Supervisión","hours":40,"total":1888.0},{"area":"Recursos Humanos","code":"S12","name":"Seguridad y Salud en el Trabajo","hours":120,"total":5664.0},{"area":"Tecnología y Servicios Compartidos","code":"T01","name":"Plataforma transversal compartida","hours":160,"total":7552.0},{"area":"Tecnología y Servicios Compartidos","code":"T02","name":"Acceso móvil transversal (condicionado)","hours":72,"total":3398.4},{"area":"Tecnología y Servicios Compartidos","code":"T03","name":"Migración de datos","hours":72,"total":3398.4},{"area":"Gestión Documental","code":"S14","name":"Gestión documental","hours":248,"total":11705.6}],"processes":[{"id":"P01","area":"Comercial","system":"S01","sysname":"Gestión Comercial y Ventas","subsystem":"Clientes y oportunidades","name":"Prospección y oportunidades","flow":"Registrar cliente o prospecto → clasificar público/privado → registrar seguimiento → calificar → actualizar estado","deliverable":"Ficha de cliente y oportunidad","codes":"VE-VC-01","hours":40,"requires":[],"rate":40,"subtotal":1600,"igv":288.0,"total":1888.0},{"id":"P02","area":"Comercial","system":"S01","sysname":"Gestión Comercial y Ventas","subsystem":"Cotizaciones, precios y ventas","name":"Cotización y aceptación","flow":"Seleccionar productos → consultar disponibilidad → aplicar precios/descuentos → aprobar → versionar → enviar → registrar aceptación","deliverable":"Cotización aprobada; historial de versiones","codes":"VE-VC-02,03,04","hours":72,"requires":["P01","P12"],"rate":40,"subtotal":2880,"igv":518.4,"total":3398.4},{"id":"P03","area":"Comercial","system":"S01","sysname":"Gestión Comercial y Ventas","subsystem":"Cotizaciones, precios y ventas","name":"Formalización comercial","flow":"Convertir cotización aceptada → orden de venta → asociar guía/factura según corresponda","deliverable":"Orden de venta vinculada","codes":"VE-VC-05","hours":40,"requires":["P02"],"rate":40,"subtotal":1600,"igv":288.0,"total":1888.0},{"id":"P04","area":"Comercial","system":"S01","sysname":"Gestión Comercial y Ventas","subsystem":"Reportes comerciales","name":"Comisiones y seguimiento","flow":"Asignar vendedor → aplicar regla de comisión → registrar operaciones → generar indicadores","deliverable":"Cálculo de comisión y tablero comercial","codes":"VE-VC-06,07","hours":40,"requires":["P01","P02"],"rate":40,"subtotal":1600,"igv":288.0,"total":1888.0},{"id":"P05","area":"Comercial","system":"S02","sysname":"Gestión de Alquileres","subsystem":"Contratos y renovaciones","name":"Contratación de alquiler","flow":"Registrar alquiler → definir tarifa, equipos y plazo → formalizar contrato → controlar vigencia","deliverable":"Contrato trazable","codes":"VE-AQ-01","hours":72,"requires":[],"rate":40,"subtotal":2880,"igv":518.4,"total":3398.4},{"id":"P06","area":"Comercial","system":"S02","sysname":"Gestión de Alquileres","subsystem":"Entrega y devolución de alquileres","name":"Ejecución y devolución","flow":"Asignar IMEI → registrar salida y acta → controlar devolución → inspeccionar → reincorporar o enviar a revisión","deliverable":"Movimiento por IMEI y acta","codes":"VE-AQ-02","hours":112,"requires":["P13"],"rate":40,"subtotal":4480,"igv":806.4,"total":5286.4},{"id":"P07","area":"Comercial","system":"S02","sysname":"Gestión de Alquileres","subsystem":"Contratos y renovaciones","name":"Renovación o término","flow":"Alertar vencimiento → decidir renovación → actualizar vigencia o cerrar → informar facturación","deliverable":"Contrato renovado/cerrado","codes":"VE-AQ-03","hours":40,"requires":["P05"],"rate":40,"subtotal":1600,"igv":288.0,"total":1888.0},{"id":"P08","area":"Comercial","system":"S08","sysname":"Licitaciones y Contratos Públicos","subsystem":"Oportunidades, expedientes y contratos","name":"Captación y seguimiento de licitaciones","flow":"Registrar oportunidad pública y fuente → programar calendario → alertar hitos","deliverable":"Expediente de oportunidad y agenda","codes":"VE-LI-01,02","hours":40,"requires":[],"rate":40,"subtotal":1600,"igv":288.0,"total":1888.0},{"id":"P09","area":"Comercial","system":"S08","sysname":"Licitaciones y Contratos Públicos","subsystem":"Oportunidades, expedientes y contratos","name":"Preparación de propuesta y resultado","flow":"Reunir documentación técnica/económica → validar → presentar por canal oficial → registrar resultado","deliverable":"Expediente y resultado","codes":"VE-LI-03,05","hours":72,"requires":["P08"],"rate":40,"subtotal":2880,"igv":518.4,"total":3398.4},{"id":"P10","area":"Comercial","system":"S08","sysname":"Licitaciones y Contratos Públicos","subsystem":"Oportunidades, expedientes y contratos","name":"Ejecución contractual","flow":"Registrar adjudicación → vincular entregas, garantías, conformidad y facturación","deliverable":"Seguimiento de contrato adjudicado","codes":"VE-LI-04","hours":72,"requires":["P08"],"rate":40,"subtotal":2880,"igv":518.4,"total":3398.4},{"id":"P11","area":"Comercial","system":"S08","sysname":"Licitaciones y Contratos Públicos","subsystem":"Oportunidades, expedientes y contratos","name":"Consulta externa SEACE","flow":"Comprobar mecanismos y permisos → integrar si viable o usar consulta manual controlada","deliverable":"Registro actualizado de oportunidades","codes":"VE-LI-06","hours":40,"requires":["P08"],"rate":40,"subtotal":1600,"igv":288.0,"total":1888.0},{"id":"P12","area":"Logística e Inventarios","system":"S03","sysname":"Gestión de Inventarios y Almacenes","subsystem":"Recepción e ingreso","name":"Ingreso e inspección de equipos","flow":"Recibir compra → contar → capturar IMEI/serie → inspeccionar → registrar ubicación","deliverable":"Ingreso e identificación única de equipos","codes":"AL-IN-01,02,03","hours":72,"requires":[],"rate":40,"subtotal":2880,"igv":518.4,"total":3398.4},{"id":"P13","area":"Logística e Inventarios","system":"S03","sysname":"Gestión de Inventarios y Almacenes","subsystem":"Salidas, reservas y movimientos","name":"Reserva, preparación y salida","flow":"Consultar stock disponible → reservar IMEI → preparar pedido → verificar IMEI → registrar destino y salida","deliverable":"Movimiento y existencia actualizados","codes":"AL-SM-01,03,04","hours":72,"requires":["P12"],"rate":40,"subtotal":2880,"igv":518.4,"total":3398.4},{"id":"P14","area":"Logística e Inventarios","system":"S03","sysname":"Gestión de Inventarios y Almacenes","subsystem":"Salidas, reservas y movimientos","name":"Devolución y reingreso","flow":"Vincular salida previa → verificar IMEI recibido → inspeccionar → restituir o bloquear disponibilidad","deliverable":"Reingreso, condición y estado","codes":"AL-SM-02","hours":72,"requires":["P13"],"rate":40,"subtotal":2880,"igv":518.4,"total":3398.4},{"id":"P15","area":"Logística e Inventarios","system":"S03","sysname":"Gestión de Inventarios y Almacenes","subsystem":"Salidas, reservas y movimientos","name":"Traslado y entrega","flow":"Programar despacho → autorizar traslado → registrar transferencia y recepción","deliverable":"Traslado/despacho trazable","codes":"AL-SM-05,06","hours":40,"requires":["P12","P13"],"rate":40,"subtotal":1600,"igv":288.0,"total":1888.0},{"id":"P16","area":"Logística e Inventarios","system":"S03","sysname":"Gestión de Inventarios y Almacenes","subsystem":"Control físico y trazabilidad","name":"Inventario y conciliación","flow":"Contar físicamente → comparar registros → aprobar ajustes → actualizar kárdex → reportar alertas","deliverable":"Acta de conteo, ajustes e indicadores","codes":"AL-CI-01,02,03,04","hours":72,"requires":["P12"],"rate":40,"subtotal":2880,"igv":518.4,"total":3398.4},{"id":"P17","area":"Logística e Inventarios","system":"S04","sysname":"Compras e Importaciones","subsystem":"Compras y proveedores","name":"Evaluación y compra local","flow":"Registrar proveedor → solicitar cotizaciones → comparar → aprobar → emitir orden de compra","deliverable":"Orden de compra aprobada","codes":"LO-CL-01,02,03","hours":40,"requires":[],"rate":40,"subtotal":1600,"igv":288.0,"total":1888.0},{"id":"P18","area":"Logística e Inventarios","system":"S04","sysname":"Compras e Importaciones","subsystem":"Compras y proveedores","name":"Compra de servicios de operadores","flow":"Registrar proveedor y servicios de conectividad → vigencia/costo → controlar obligaciones","deliverable":"Registro de líneas y contratos de servicios","codes":"LO-CL-04","hours":40,"requires":["P17"],"rate":40,"subtotal":1600,"igv":288.0,"total":1888.0},{"id":"P19","area":"Logística e Inventarios","system":"S04","sysname":"Compras e Importaciones","subsystem":"Importaciones y nacionalización","name":"Preparación regulatoria","flow":"Identificar producto → registrar homologación y permiso aplicable → controlar vencimientos","deliverable":"Documentación de importación","codes":"LO-IM-01","hours":72,"requires":[],"rate":40,"subtotal":2880,"igv":518.4,"total":3398.4},{"id":"P20","area":"Logística e Inventarios","system":"S04","sysname":"Compras e Importaciones","subsystem":"Importaciones y nacionalización","name":"Seguimiento y costeo de importación","flow":"Registrar pedido/embarque/DAM/levante → agregar flete/seguros/tributos → recibir equipos por IMEI","deliverable":"Expediente importación, costeo y recepción","codes":"LO-IM-02,03,04","hours":72,"requires":["P17"],"rate":40,"subtotal":2880,"igv":518.4,"total":3398.4},{"id":"P21","area":"Administración y Finanzas","system":"S05","sysname":"Facturación y Comprobantes Electrónicos","subsystem":"Emisión y control de comprobantes","name":"Emisión y respuesta tributaria","flow":"Validar operación autorizada → generar comprobante → transmitir vía mecanismo habilitado → registrar estado/acuse","deliverable":"Comprobante, respuesta y trazabilidad","codes":"AD-FE-01","hours":112,"requires":[],"rate":40,"subtotal":4480,"igv":806.4,"total":5286.4},{"id":"P22","area":"Administración y Finanzas","system":"S05","sysname":"Facturación y Comprobantes Electrónicos","subsystem":"Emisión y control de comprobantes","name":"Guías y reglas tributarias","flow":"Preparar guía con IMEI → validar datos de traslado → gestionar emisión autorizada; registrar detracciones/retenciones","deliverable":"Guía vinculada y controles tributarios","codes":"AD-FE-02,04","hours":112,"requires":["P12","P21"],"rate":40,"subtotal":4480,"igv":806.4,"total":5286.4},{"id":"P23","area":"Administración y Finanzas","system":"S05","sysname":"Facturación y Comprobantes Electrónicos","subsystem":"Facturación periódica","name":"Facturación recurrente","flow":"Leer contratos vigentes → generar periodos → revisar → emitir → registrar periodos facturados","deliverable":"Calendario y comprobantes recurrentes","codes":"AD-FE-03","hours":72,"requires":["P21"],"rate":40,"subtotal":2880,"igv":518.4,"total":3398.4},{"id":"P24","area":"Administración y Finanzas","system":"S06","sysname":"Administración, Tesorería y Cobranzas","subsystem":"Cobranzas y tesorería","name":"Cuentas por cobrar","flow":"Recibir comprobantes → registrar vencimientos → aplicar cobros → actualizar saldos → alertar morosidad","deliverable":"Estado de cuenta y alertas","codes":"AD-CT-01,02","hours":72,"requires":["P21"],"rate":40,"subtotal":2880,"igv":518.4,"total":3398.4},{"id":"P25","area":"Administración y Finanzas","system":"S06","sysname":"Administración, Tesorería y Cobranzas","subsystem":"Cobranzas y tesorería","name":"Tesorería y conciliación","flow":"Importar extractos aceptados → asociar movimientos → revisar diferencias → conciliar","deliverable":"Conciliación asistida","codes":"AD-CT-03","hours":40,"requires":[],"rate":40,"subtotal":1600,"igv":288.0,"total":1888.0},{"id":"P26","area":"Administración y Finanzas","system":"S06","sysname":"Administración, Tesorería y Cobranzas","subsystem":"Cobranzas y tesorería","name":"Programación de pagos","flow":"Registrar obligación → programar → autorizar → registrar pago y comprobante","deliverable":"Calendario y control de pagos","codes":"AD-CT-04","hours":40,"requires":[],"rate":40,"subtotal":1600,"igv":288.0,"total":1888.0},{"id":"P27","area":"Administración y Finanzas","system":"S06","sysname":"Administración, Tesorería y Cobranzas","subsystem":"Control administrativo y reportes","name":"Compromisos y evidencias","flow":"Registrar fechas de contratos/servicios → alertar → relacionar documentos → auditar cambios","deliverable":"Agenda, expediente y tablero gerencial","codes":"AD-CR-01,02,03","hours":40,"requires":[],"rate":40,"subtotal":1600,"igv":288.0,"total":1888.0},{"id":"P28","area":"Administración y Finanzas","system":"S13","sysname":"Contabilidad y Libros Electrónicos","subsystem":"Contabilidad general","name":"Registro y cierre contable","flow":"Configurar PCGE → recibir asientos de sistemas origen → conciliar → cerrar periodo","deliverable":"Asientos y cierre","codes":"CO-CG-01,02","hours":112,"requires":["P21"],"rate":40,"subtotal":4480,"igv":806.4,"total":5286.4},{"id":"P29","area":"Administración y Finanzas","system":"S13","sysname":"Contabilidad y Libros Electrónicos","subsystem":"Contabilidad general","name":"Estados financieros y activos","flow":"Registrar activos/depreciaciones → consolidar saldos → preparar estados","deliverable":"Reportes contables","codes":"CO-CG-03,04","hours":72,"requires":["P28"],"rate":40,"subtotal":2880,"igv":518.4,"total":3398.4},{"id":"P30","area":"Administración y Finanzas","system":"S13","sysname":"Contabilidad y Libros Electrónicos","subsystem":"Libros y obligaciones tributarias","name":"Registros y exportación tributaria","flow":"Validar compras/ventas → preparar SIRE/PLE o exportes aplicables → revisión por contador","deliverable":"Archivos y registros de control","codes":"CO-LS-01,02,03","hours":72,"requires":["P28"],"rate":40,"subtotal":2880,"igv":518.4,"total":3398.4},{"id":"P31","area":"Servicio Técnico y Postventa","system":"S07","sysname":"Servicio Técnico, Garantías y Postventa","subsystem":"Soporte, reparación y garantías","name":"Atención de incidentes","flow":"Crear ticket → clasificar prioridad → asignar técnico → atender → cerrar","deliverable":"Ticket con tiempos y responsable","codes":"VE-PS-01","hours":40,"requires":[],"rate":40,"subtotal":1600,"igv":288.0,"total":1888.0},{"id":"P32","area":"Servicio Técnico y Postventa","system":"S07","sysname":"Servicio Técnico, Garantías y Postventa","subsystem":"Soporte, reparación y garantías","name":"Garantías y reparación por IMEI","flow":"Validar garantía/IMEI → registrar diagnóstico → intervención → pruebas → entrega","deliverable":"Historial de intervención y condición","codes":"VE-PS-02,03","hours":72,"requires":["P12","P31"],"rate":40,"subtotal":2880,"igv":518.4,"total":3398.4},{"id":"P33","area":"Servicio Técnico y Postventa","system":"S07","sysname":"Servicio Técnico, Garantías y Postventa","subsystem":"Soporte, reparación y garantías","name":"Indicadores de postventa","flow":"Consolidar tickets → calcular primera respuesta, solución y reincidencias","deliverable":"Tablero de soporte","codes":"VE-PS-04","hours":20,"requires":["P31"],"rate":40,"subtotal":800,"igv":144.0,"total":944.0},{"id":"P34","area":"Recursos Humanos","system":"S09","sysname":"Control de Asistencia y Vacaciones","subsystem":"Control de asistencia y jornada","name":"Asistencia, horarios y teletrabajo","flow":"Definir turno → registrar marcación → validar ubicación y excepciones → calcular incidencia","deliverable":"Registro de jornada y alertas","codes":"RH-AV-01,02,03,07","hours":72,"requires":[],"rate":40,"subtotal":2880,"igv":518.4,"total":3398.4},{"id":"P35","area":"Recursos Humanos","system":"S09","sysname":"Control de Asistencia y Vacaciones","subsystem":"Permisos y licencias","name":"Gestión de permisos","flow":"Solicitar → adjuntar sustento → aprobar/rechazar → afectar control de asistencia","deliverable":"Solicitud y estado aprobatorio","codes":"RH-AV-04","hours":40,"requires":[],"rate":40,"subtotal":1600,"igv":288.0,"total":1888.0},{"id":"P36","area":"Recursos Humanos","system":"S09","sysname":"Control de Asistencia y Vacaciones","subsystem":"Control de asistencia y jornada","name":"Horas extraordinarias","flow":"Solicitar sobretiempo → autorizar → registrar ejecución → remitir incidencia aprobada","deliverable":"Horas extras verificadas","codes":"RH-AV-05","hours":40,"requires":["P34"],"rate":40,"subtotal":1600,"igv":288.0,"total":1888.0},{"id":"P37","area":"Recursos Humanos","system":"S09","sysname":"Control de Asistencia y Vacaciones","subsystem":"Vacaciones","name":"Programación y control vacacional","flow":"Calcular saldo según reglas aplicables → solicitar → aprobar → registrar goce y cierre","deliverable":"Rol y saldo actualizado","codes":"RH-AV-06","hours":72,"requires":[],"rate":40,"subtotal":2880,"igv":518.4,"total":3398.4},{"id":"P38","area":"Recursos Humanos","system":"S10","sysname":"Planillas y Beneficios Laborales","subsystem":"Legajo y contratación laboral","name":"Registro del trabajador","flow":"Alta de trabajador → adjuntar contrato → controlar vigencia y modificaciones","deliverable":"Legajo laboral base","codes":"RH-PL-01","hours":40,"requires":[],"rate":40,"subtotal":1600,"igv":288.0,"total":1888.0},{"id":"P39","area":"Recursos Humanos","system":"S10","sysname":"Planillas y Beneficios Laborales","subsystem":"Cálculo de planillas","name":"Procesamiento mensual","flow":"Registrar conceptos → incorporar incidencias → calcular haberes, aportes, retenciones y descuentos → validar","deliverable":"Preplanilla y planilla de pago","codes":"RH-PL-02,03,09","hours":112,"requires":["P38"],"rate":40,"subtotal":4480,"igv":806.4,"total":5286.4},{"id":"P40","area":"Recursos Humanos","system":"S10","sysname":"Planillas y Beneficios Laborales","subsystem":"Beneficios sociales y liquidación","name":"Beneficios laborales","flow":"Calcular gratificaciones/CTS/liquidaciones según régimen aplicable → revisar → registrar","deliverable":"Beneficios y liquidaciones","codes":"RH-PL-05,06,07","hours":72,"requires":["P39"],"rate":40,"subtotal":2880,"igv":518.4,"total":3398.4},{"id":"P41","area":"Recursos Humanos","system":"S10","sysname":"Planillas y Beneficios Laborales","subsystem":"Emisión, declaración y pagos","name":"Boletas, archivos y cierre","flow":"Cerrar planilla → emitir boletas → preparar archivos SUNAT/banco → registrar constancias","deliverable":"Boleta y archivos de exportación","codes":"RH-PL-04,08,10","hours":72,"requires":["P39"],"rate":40,"subtotal":2880,"igv":518.4,"total":3398.4},{"id":"P42","area":"Recursos Humanos","system":"S11","sysname":"Gestión de Actividades y Supervisión","subsystem":"Actividades, asignaciones y seguimiento","name":"Tareas y supervisión","flow":"Planificar tareas → asignar plazos → registrar avance/bloqueo → revisar → reportar","deliverable":"Seguimiento individual y tablero por supervisor","codes":"RH-AV-08,09","hours":40,"requires":[],"rate":40,"subtotal":1600,"igv":288.0,"total":1888.0},{"id":"P43","area":"Recursos Humanos","system":"S12","sysname":"Seguridad y Salud en el Trabajo","subsystem":"Prevención y cumplimiento SST","name":"Identificación de riesgos","flow":"Registrar puestos → identificar peligros → evaluar riesgos → aprobar controles","deliverable":"IPERC y controles","codes":"RH-SS-01","hours":40,"requires":[],"rate":40,"subtotal":1600,"igv":288.0,"total":1888.0},{"id":"P44","area":"Recursos Humanos","system":"S12","sysname":"Seguridad y Salud en el Trabajo","subsystem":"Prevención y cumplimiento SST","name":"Evidencia de prevención","flow":"Programar y registrar EPP, inducciones y exámenes médicos con vencimientos","deliverable":"Evidencias y alertas","codes":"RH-SS-02,03,04","hours":40,"requires":[],"rate":40,"subtotal":1600,"igv":288.0,"total":1888.0},{"id":"P45","area":"Recursos Humanos","system":"S12","sysname":"Seguridad y Salud en el Trabajo","subsystem":"Prevención y cumplimiento SST","name":"Incidentes y planes","flow":"Registrar incidente → investigar → definir acciones → verificar cierre → programar inspecciones","deliverable":"Registros y seguimiento SST","codes":"RH-SS-05,06","hours":40,"requires":[],"rate":40,"subtotal":1600,"igv":288.0,"total":1888.0},{"id":"P46","area":"Tecnología y Servicios Compartidos","system":"T01","sysname":"Plataforma transversal compartida","subsystem":"Infraestructura y núcleo","name":"Autenticación, roles, maestros, auditoría y repositorio","flow":"Configurar roles/usuarios → datos maestros → controles de trazabilidad → respaldos → pruebas","deliverable":"Núcleo reutilizable y segurizado","codes":"BA-PB-01..06","hours":160,"requires":[],"rate":40,"subtotal":6400,"igv":1152.0,"total":7552.0},{"id":"P47","area":"Tecnología y Servicios Compartidos","system":"T02","sysname":"Acceso móvil transversal (condicionado)","subsystem":"Acceso móvil responsive","name":"Interfaz móvil web para operaciones seleccionadas","flow":"Adaptar formularios y consultas → validar permisos móviles → pruebas dispositivos","deliverable":"Interfaz responsive de procesos autorizados","codes":"BA-AM-01","hours":72,"requires":[],"rate":40,"subtotal":2880,"igv":518.4,"total":3398.4},{"id":"P48","area":"Gestión Documental","system":"S14","subsystem":"Trámite documentario","name":"Registro, derivación y seguimiento de documentos","codes":"GD-TR-01..04","flow":"Registrar documento → numerar por área y tipo → derivar con hoja de ruta → alertar plazos","deliverable":"Registro documental con hoja de ruta y bandeja de pendientes","sysname":"Gestión documental","hours":88,"requires":[],"rate":40,"subtotal":3520,"igv":633.6,"total":4153.6},{"id":"P49","area":"Gestión Documental","system":"S14","subsystem":"Firma digital","name":"Firma digital, visto bueno y verificación","codes":"GD-FD-01..03","flow":"Preparar PDF → visto bueno → firmar con certificado (token USB) → verificar firmas recibidas","deliverable":"Documentos firmados digitalmente y verificables","sysname":"Gestión documental","hours":80,"requires":["P48"],"rate":40,"subtotal":3200,"igv":576.0,"total":3776.0},{"id":"P50","area":"Gestión Documental","system":"S14","subsystem":"Correo corporativo","name":"Correo corporativo y envío de documentos","codes":"GD-CO-01..02","flow":"Conectar buzones → archivar correos en el expediente → enviar documentos con constancia","deliverable":"Expediente con correos archivados y constancias de envío","sysname":"Gestión documental","hours":44,"requires":["P48"],"rate":40,"subtotal":1760,"igv":316.8,"total":2076.8},{"id":"P51","area":"Gestión Documental","system":"S14","subsystem":"Archivo digital","name":"Archivo digital, versiones y conservación","codes":"GD-AR-01..02","flow":"Clasificar por serie → versionar → buscar por contenido → controlar plazos, préstamo y eliminación","deliverable":"Archivo digital con búsqueda y reglas de conservación","sysname":"Gestión documental","hours":36,"requires":["P48"],"rate":40,"subtotal":1440,"igv":259.2,"total":1699.2},{"id":"P52","area":"Tecnología y Servicios Compartidos","system":"T03","subsystem":"Migración","name":"Migración desde Starsoft","codes":"SV-MD-01","flow":"Extraer productos, clientes, proveedores y saldos → depurar → cargar → conciliar","deliverable":"Datos maestros y saldos migrados y conciliados","sysname":"Migración de datos","hours":40,"requires":[],"rate":40,"subtotal":1600,"igv":288.0,"total":1888.0},{"id":"P53","area":"Tecnología y Servicios Compartidos","system":"T03","subsystem":"Migración","name":"Migración desde Excel","codes":"SV-MD-02","flow":"Recibir plantillas de trabajadores, contratos y alquileres → validar → cargar → conciliar","deliverable":"Trabajadores, contratos y alquileres cargados","sysname":"Migración de datos","hours":32,"requires":[],"rate":40,"subtotal":1280,"igv":230.4,"total":1510.4}],"checks":{"processes":53,"hours":3300,"netCents":13200000}};
+const CONFIG={"issuer":{"company":"INGENARI","ruc":"","email":"","name":"Hiroki Paico"},"receiverEmail":"","submitEndpoint":"https://script.google.com/macros/s/AKfycbyrJs83rGprW1xb6cvtXryXaw0NYI_-o8oYgy79Bb9aGAGdN7ihnBnvilK8xgwotzZi8g/exec","validDays":15,"edition":"cliente"};
+const DEFAULTS=CATALOG.processes;
+const VAT=CATALOG.vatRate, PLATFORM=CATALOG.platformId, KEY='COTIZADOR_SIGMA_'+String(CONFIG.edition).toUpperCase()+'_V'+CATALOG.schemaVersion;
+const ISSUER={senderCompany:CONFIG.issuer?.company||'',senderRuc:CONFIG.issuer?.ruc||'',senderEmail:CONFIG.issuer?.email||'',senderName:CONFIG.issuer?.name||'',validDays:Number(CONFIG.validDays)||15,terms:''};
+const money=n=>'S/ '+Number(n||0).toLocaleString('es-PE',{minimumFractionDigits:2,maximumFractionDigits:2});
+const round=n=>Math.round((n+Number.EPSILON)*100)/100;
+const id=x=>document.getElementById(x);
+const node=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=String(txt);return n};
+const add=(p,...ch)=>(p.append(...ch),p);
+const saveFile=(blob,name)=>{const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),16000)};
+const jsonFile=(obj,name)=>saveFile(new Blob([JSON.stringify(obj,null,2)],{type:'application/json'}),name);
+let app={draft:{client:{company:'',ruc:'',notes:''},requesters:[{id:1,name:'',position:'',area:'',email:'',phone:''}],selected:[],diagnostics:{}},requests:[],overrides:{},custom:[],settings:{...ISSUER},auth:null};
+let auth=false,view='client',tab='requests',activeReq='',area='Todas',query='',adminQuery='';
+let nextReqNo=1;
+const events=new Set();const publish=()=>{for(const cb of events)cb()};const subscribe=cb=>events.add(cb);
+function load(){try{const v=JSON.parse(localStorage.getItem(KEY)||'null');if(!v||typeof v!=='object')return;for(const f of ['draft','requests','overrides','custom','settings','auth'])if(v[f]!==undefined)app[f]=v[f];}catch(e){};
+ if(!app.draft||!Array.isArray(app.draft.selected))app.draft={client:{company:'',ruc:'',notes:''},requesters:[{id:1,name:'',position:'',area:'',email:'',phone:''}],selected:[],diagnostics:{}};
+ if(!app.draft.client||typeof app.draft.client!=='object')app.draft.client={company:'',ruc:'',notes:''};
+ if(!app.draft.diagnostics||typeof app.draft.diagnostics!=='object'||Array.isArray(app.draft.diagnostics))app.draft.diagnostics={};
+ if(!Array.isArray(app.draft.requesters)||!app.draft.requesters.length)app.draft.requesters=[{id:1,name:'',position:'',area:'',email:'',phone:''}];
+ if(!Array.isArray(app.requests))app.requests=[];else app.requests=app.requests.filter(makeReqValid).slice(0,500);
+ if(!app.overrides||typeof app.overrides!=='object'||Array.isArray(app.overrides))app.overrides={};if(!Array.isArray(app.custom))app.custom=[];else app.custom=app.custom.filter(p=>p&&typeof p.id==='string'&&typeof p.name==='string').slice(0,100);
+ app.settings=CONFIG.edition==='admin'?{...ISSUER,...app.settings}:{...ISSUER};
+}
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(app))}catch(e){notify('No se pudieron guardar los datos en el almacenamiento local.',true)}}
+function localDay(d=new Date()){const p=n=>String(n).padStart(2,'0');return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())}
+function notify(message,err=false){const loc=id(view==='admin'?'request-detail':view==='login'?'login-errors':'client-errors');loc.classList.remove('hide');const n=node('div',err?'error':'success',message);loc.prepend(n);setTimeout(()=>n.remove(),10000)}
+function catalog(){return [...DEFAULTS.map(p=>({...p,...(app.overrides[p.id]||{})})),...app.custom.map(p=>({...p}))]}
+function isEnabled(p){return p.enabled!==false}
+function isBusiness(p){return Boolean(p&&/^S\d{2}$/.test(p.system))}
+function isComplement(p){return Boolean(p&&/^T\d{2}$/.test(p.system)&&p.id!==PLATFORM)}
+function eligibleSelection(ids){const all=catalog(),map=new Map(all.map(p=>[p.id,p]));let a=[...getSelected(ids)].filter(x=>x!==PLATFORM&&map.has(x));if(!a.some(x=>isBusiness(map.get(x))))a=a.filter(x=>!isComplement(map.get(x)));return a}
+function requiresOf(p){return Array.isArray(p?.requires)?p.requires.filter(x=>typeof x==='string'):[]}
+function requirementsOf(pid,map){const out=new Set(),stack=[...requiresOf(map.get(pid))];while(stack.length){const x=stack.pop();if(out.has(x)||x===pid||!map.has(x))continue;out.add(x);stack.push(...requiresOf(map.get(x)))}return out}
+function withRequirements(ids){const map=new Map(catalog().map(p=>[p.id,p])),set=getSelected(ids);for(const x of [...set])for(const r of requirementsOf(x,map))set.add(r);return [...set]}
+function dependentsIn(pid,ids){const map=new Map(catalog().map(p=>[p.id,p]));return [...getSelected(ids)].filter(x=>x!==pid&&requirementsOf(x,map).has(pid))}
+function nameOf(pid){const p=catalog().find(x=>x.id===pid);return p?p.name:pid}
+function validateCatalog(){const c=CATALOG.checks||{};const net=DEFAULTS.reduce((a,p)=>a+Math.round(p.subtotal*100),0);const hours=DEFAULTS.reduce((a,p)=>a+Number(p.hours||0),0);const ids=new Set(DEFAULTS.map(p=>p.id));const bad=[];if(CATALOG.kind!=='sigma-cotizador-catalogo')bad.push('tipo de archivo');if(DEFAULTS.length!==c.processes)bad.push('cantidad de procesos');if(hours!==c.hours)bad.push('horas');if(net!==c.netCents)bad.push('importe');if(ids.size!==DEFAULTS.length)bad.push('códigos duplicados');if(DEFAULTS.find(x=>x.id===PLATFORM)?.system!=='T01')bad.push('implementación base');for(const p of DEFAULTS)for(const r of requiresOf(p))if(!ids.has(r))bad.push(p.id+' requiere '+r);if(bad.length)throw Error('El catálogo embebido no es consistente: '+bad.join(', '))}
+function price(p){const v=Number(p.subtotal);return Number.isFinite(v)&&v>=0?round(v):0}
+function getSelected(ids){return new Set((Array.isArray(ids)?ids:[]).filter(x=>typeof x==='string'))}
+function toCents(value){const n=Number(value);return Number.isFinite(n)&&n>=0&&n<=100000000?Math.round((n+Number.EPSILON)*100):0}
+function breakdown(ids,adjustments){
+ const all=catalog(), map=new Map(all.map(p=>[p.id,p]));
+ const selected=getSelected(eligibleSelection(ids));
+ const chosen=[...selected].filter(x=>map.has(x)&&(isEnabled(map.get(x))||Boolean(adjustments&&Object.prototype.hasOwnProperty.call(adjustments,x))));
+ const itemIds=chosen.slice();
+ if(chosen.length&&map.has(PLATFORM))itemIds.unshift(PLATFORM);
+ const items=itemIds.map(x=>{
+   const {igv:_ignoredItemTax,total:_ignoredItemTotal,...p}=map.get(x);
+   const raw=adjustments&&Object.prototype.hasOwnProperty.call(adjustments,x)?adjustments[x]:price(p);
+   // Las partidas se almacenan y muestran SIN IGV. El impuesto se calcula solo al cierre.
+   return {...p,subtotal:toCents(raw)/100};
+ });
+ const subtotalCents=items.reduce((acc,p)=>acc+toCents(p.subtotal),0);
+ const taxCents=Math.round(subtotalCents*VAT);
+ const processSubtotalCents=items.filter(p=>p.id!==PLATFORM).reduce((acc,p)=>acc+toCents(p.subtotal),0);
+ const platformItem=items.find(p=>p.id===PLATFORM);
+ const platformSubtotalCents=platformItem?toCents(platformItem.subtotal):0;
+ const functionalSystems=new Set(items.filter(isBusiness).map(p=>p.system));
+ return {
+   items,subtotal:subtotalCents/100,tax:taxCents/100,total:(subtotalCents+taxCents)/100,
+   processSubtotal:processSubtotalCents/100,platformSubtotal:platformSubtotalCents/100,
+   processes:items.filter(isBusiness).length,extras:items.filter(isComplement).length,systems:functionalSystems.size,
+   platformIncluded:Boolean(platformItem),hours:items.reduce((acc,p)=>acc+Number(p.hours||0),0)
+ };
+}
+
+// Reparte el IGV por línea de forma acumulada para que las líneas sumen exactamente el total.
+// La implementación base va primero y se muestra en su propia línea, una sola vez.
+function presentationPricing(ids,adjustments){
+ const quote=breakdown(ids,adjustments),prices=new Map(),systemTotals=new Map();
+ let cumulative=0;
+ for(const p of quote.items){
+  const before=Math.round(cumulative*(1+VAT));cumulative+=toCents(p.subtotal);
+  const gross=Math.round(cumulative*(1+VAT))-before;
+  prices.set(p.id,{grossCents:gross,netCents:toCents(p.subtotal)});
+  if(p.id!==PLATFORM)systemTotals.set(p.system,(systemTotals.get(p.system)||0)+gross);
+ }
+ if(Math.round(quote.total*100)!==[...prices.values()].reduce((a,v)=>a+v.grossCents,0))throw Error('Los precios por línea no concilian con el total.');
+ return {...quote,prices,systemTotals,platformGrossCents:prices.get(PLATFORM)?.grossCents||0};
+}
+function addCostIncludingTax(pid,selected){
+ if(isComplement(catalog().find(p=>p.id===pid))&&!breakdown(selected).systems)return 0;
+ const before=breakdown(selected).total;
+ const after=breakdown(withRequirements([...selected,pid])).total;
+ return Math.max(0,toCents(after)-toCents(before));
+}
+function addSystemCostIncludingTax(sys,selected){
+ if(/^T\d{2}$/.test(sys)&&!breakdown(selected).systems)return 0;
+ const extra=catalog().filter(p=>p.id!==PLATFORM&&p.system===sys&&isEnabled(p)).map(p=>p.id);
+ return Math.max(0,toCents(breakdown(withRequirements([...selected,...extra])).total)-toCents(breakdown(selected).total));
+}
+const areas=CATALOG.areas;const systems=CATALOG.systems;
+function systemName(code){return systems.find(s=>s.code===code)?.name||catalog().find(p=>p.system===code)?.sysname||code}
+function viewTo(v){view=v;id('client-view').classList.toggle('hide',v!=='client');id('login-view')?.classList.toggle('hide',v!=='login');id('admin-view')?.classList.toggle('hide',v!=='admin');id('nav-client').classList.toggle('active',v==='client');id('nav-admin')?.classList.toggle('active',v==='admin'||v==='login');id('nav-logout')?.classList.toggle('hide',!auth);if(v==='client')renderClient();if(v==='admin'&&typeof renderAdmin==='function')renderAdmin()}
+function renderAreas(){const box=id('area-tabs'),f=document.createDocumentFragment();for(const name of ['Todas',...areas.map(a=>a.name)]){const b=node('button','chip'+(name===area?' active':''),name);b.type='button';b.dataset.area=name;f.append(b)}box.replaceChildren(f)}
+function renderCatalog(){
+ const box=id('catalog'),frag=document.createDocumentFragment(),q=query.trim().toLowerCase(),selected=[...getSelected(app.draft.selected)];
+ const selectedSet=new Set(selected),presentation=presentationPricing(selected),all=catalog(),map=new Map(all.map(p=>[p.id,p]));
+ const available=all.filter(p=>p.id!==PLATFORM&&isEnabled(p));
+ let blocks=0;
+ for(const a of areas){
+  if(area!=='Todas'&&area!==a.name)continue;
+  const systemIds=[...new Set(available.filter(p=>p.area===a.name).map(p=>p.system))];
+  for(const sys of systemIds){
+   const group=available.filter(p=>p.area===a.name&&p.system===sys);
+   const items=group.filter(p=>!q||[p.name,p.sysname,p.flow,p.codes,p.subsystem].some(t=>String(t||'').toLowerCase().includes(q)));
+   if(!items.length)continue;
+   blocks++;
+   const currentSelected=group.filter(p=>selectedSet.has(p.id));
+   const sysSelectedGross=(presentation.systemTotals.get(sys)||0)/100;
+   const systemIncrement=addSystemCostIncludingTax(sys,selected)/100;
+   const compl=/^T\d{2}$/.test(sys),locked=compl&&!presentation.systems;
+   const block=node('div','system'),head=node('div','systemhead'),titles=node('div');
+   titles.append(node('strong','',(compl?'Complemento opcional · ':'Sistema '+sys+' · ')+systemName(sys)));
+   titles.append(node('small','',a.name+' · '+group.length+(compl?(group.length===1?' complemento':' complementos'):(group.length===1?' proceso empresarial':' procesos empresariales'))));
+   const totalLine=node('small','system-total-price',locked
+     ?'Complemento: primero seleccione al menos un proceso empresarial.'
+     :currentSelected.length?'Seleccionado en este '+(compl?'complemento':'sistema')+': '+money(sysSelectedGross)+' · IGV incluido'
+     :'Agregar '+(compl?'el complemento':'el sistema completo')+': +'+money(systemIncrement)+' · IGV incluido'+(!selected.length?' (con implementación base)':''));
+   titles.append(totalLine);
+   const btn=node('button','','');btn.type='button';btn.dataset.selectSystem=sys;btn.disabled=locked;
+   btn.textContent=currentSelected.length===group.length?'Quitar '+(compl?'complemento':'sistema'):'Seleccionar '+(compl?'complemento':'sistema');
+   head.append(titles,btn);block.append(head);
+   for(const p of items){
+     const label=node('label','process'),cb=node('input');cb.type='checkbox';cb.dataset.process=p.id;cb.checked=selectedSet.has(p.id);cb.disabled=isComplement(p)&&!presentation.systems;
+     const main=node('div','process-main');main.append(node('strong','',p.name));
+     main.append(node('small','',(p.subsystem||'')+' · '+p.codes+' · '+Number(p.hours||0)+' h'));
+     main.append(node('p','',p.flow||p.deliverable||''));
+     const req=requiresOf(p).filter(x=>map.has(x));
+     if(req.length)main.append(node('small','process-requires','Requiere: '+req.map(x=>map.get(x).name).join(' · ')));
+     const pp=presentation.prices.get(p.id),own=Math.round(toCents(price(p))*(1+VAT));
+     const gross=pp?pp.grossCents:own;
+     let caption;
+     if(isComplement(p)&&!presentation.systems)caption='Seleccione primero un proceso empresarial';
+     else if(pp)caption='Seleccionado · IGV incluido';
+     else{const inc=addCostIncludingTax(p.id,selected);caption=inc-own>1?'Al agregarlo: +'+money(inc/100)+' (incluye '+(selected.length?'requisitos':'implementación base'+(req.length?' y requisitos':''))+')':'IGV incluido'}
+     const priceTag=node('div','process-price');priceTag.append(node('b','',money(gross/100)),node('small','',caption));
+     label.append(cb,main,priceTag);block.append(label);
+   }
+   frag.append(block);
+  }
+ }
+ box.replaceChildren(frag);
+ if(!blocks)box.append(node('div','empty','No hay procesos disponibles con el filtro actual.'));
+}
+function renderPeople(){const f=document.createDocumentFragment();app.draft.requesters.forEach((r,i)=>{const div=node('div','requester');div.dataset.person=String(r.id);const head=node('div','requester-head');head.append(node('strong','',`Responsable ${i+1}`));if(app.draft.requesters.length>1){const b=node('button','btn btn-danger btn-small','Eliminar');b.dataset.removePerson=String(r.id);head.append(b)}div.append(head);const grid=node('div','grid2');for(const [k,label,typ] of [['name','Nombres y apellidos *','text'],['position','Cargo','text'],['area','Área','text'],['email','Correo electrónico','email'],['phone','Teléfono','tel']]){const lbl=node('label','field');const sp=node('span','',label),inp=node('input');inp.value=r[k]||'';inp.type=typ;inp.dataset.personField=k;inp.dataset.personId=String(r.id);inp.maxLength=120;lbl.append(sp,inp);grid.append(lbl)}div.append(grid);f.append(div)});id('people').replaceChildren(f)}
+function renderSummary(){
+ const s=presentationPricing(app.draft.selected);
+ id('count').textContent=s.processes;
+ id('systems-count').textContent=s.systems;
+ id('extra-count').textContent=s.extras;
+ id('hours-count').textContent=Number(s.hours).toLocaleString('es-PE')+' h';
+ id('platform-status').textContent=s.platformIncluded?money(s.platformGrossCents/100):'Se agrega con el primer proceso';
+ id('selected-with-vat').textContent=money((Math.round(s.total*100)-s.platformGrossCents)/100);
+ id('subtotal').textContent=money(s.subtotal);
+ id('tax').textContent=money(s.tax);
+ id('total').textContent=money(s.total);
+ id('client-pdf').disabled=!s.processes;
+ id('client-submit').disabled=!s.processes;
+ const costLines=id('selected-breakdown'),fragment=document.createDocumentFragment();
+ if(!s.processes){fragment.append(node('p','hint','Selecciona un proceso. Cada importe incluye IGV; la implementación base se suma una sola vez.'))}
+ else{
+   if(s.platformIncluded){const row=node('div','cost-line');row.append(node('span','','Implementación base (una sola vez)'),node('strong','',money(s.platformGrossCents/100)));fragment.append(row)}
+   for(const [sys,cents] of s.systemTotals){
+     const count=s.items.filter(p=>p.id!==PLATFORM&&p.system===sys).length,compl=/^T\d{2}$/.test(sys);
+     const row=node('div','cost-line');
+     row.append(node('span','',(compl?'Complemento: ':sys+' · ')+systemName(sys)+(compl?'':' ('+count+' proceso'+(count===1?'':'s')+')')),node('strong','',money(cents/100)));
+     fragment.append(row);
+   }
+   fragment.append(node('p','hint','Importes con IGV. La implementación base figura en su propia línea y no se repite por sistema.'));
+ }
+ costLines.replaceChildren(fragment);
+ const impact=id('impact-selected'),selectedAreas=[...new Set(s.items.filter(p=>p.id!==PLATFORM).map(p=>p.area))];impact.replaceChildren();impact.append(node('b','','Resultado esperado al sistematizar'));const list=node('ul');if(!selectedAreas.length){list.append(node('li','','Selecciona procesos para visualizar los beneficios de su sistematización.'))}else{const benefits={'Comercial':'Flujos de aprobación y seguimiento de ventas, contratos y oportunidades.','Logística e Inventarios':'Entradas, salidas y devoluciones controladas por cada equipo.','Administración y Finanzas':'Obligaciones y documentos con responsables, estados y vencimientos.','Servicio Técnico y Postventa':'Solicitudes técnicas con responsable, diagnóstico, evidencia y cierre.','Recursos Humanos':'Solicitudes, aprobaciones e incidencias del personal con trazabilidad.','Tecnología y Servicios Compartidos':'Controles y componentes comunes de operación.','Gestión Documental':'Expedientes y documentos con trámite, firma, archivo y trazabilidad.'};for(const a of selectedAreas.slice(0,4))list.append(node('li','',benefits[a]||'Información estructurada y trazable.'));if(selectedAreas.length>4)list.append(node('li','','Y otros procesos seleccionados.'))}impact.append(list);renderDiagnostics();
+}
+const WORK_MODES=['Por definir','Excel / hojas de cálculo','Papel / formularios físicos','Correo y mensajería','Sistema aislado','Combinación de métodos','Otro'];
+const WORK_ISSUES=['Por definir','Registro duplicado','Errores de digitación','Aprobaciones sin seguimiento','Demoras y reprocesos','Datos dispersos entre áreas','Dificultad para generar reportes','Accesos y cambios sin trazabilidad','Otro'];
+const WORK_PRIORITIES=['Por definir','Alta','Media','Baja'];
+function cleanDiag(src){const v=src&&typeof src==='object'?src:{};return {mode:WORK_MODES.includes(v.mode)?v.mode:'Por definir',issue:WORK_ISSUES.includes(v.issue)?v.issue:'Por definir',priority:WORK_PRIORITIES.includes(v.priority)?v.priority:'Por definir',note:String(v.note||'').slice(0,450)}}
+function diagnosed(d){return d&&d.mode!=='Por definir'&&d.issue!=='Por definir'}
+function renderDiagnostics(){
+ const selected=breakdown(app.draft.selected).items.filter(isBusiness);
+ const out=id('diagnosis-list'),count=id('diagnosis-count');if(!out||!count)return;
+ const n=selected.filter(p=>diagnosed(cleanDiag(app.draft.diagnostics[p.id]))).length;
+ count.textContent=n+' de '+selected.length+' procesos descritos';
+ const frag=document.createDocumentFragment();
+ if(!selected.length){frag.append(node('div','diag-empty','Selecciona primero uno o varios procesos en el catálogo. Aquí podrás explicar cuáles tareas se hacen en Excel, papel u otras herramientas.'));out.replaceChildren(frag);return;}
+ for(const p of selected){
+  const d=cleanDiag(app.draft.diagnostics[p.id]);const el=document.createElement('details');el.className='diag-card';el.dataset.diag=p.id;
+  const sum=document.createElement('summary');const label=node('span','diag-title');label.append(node('strong','',p.name),node('small','',p.area+'  /  '+p.sysname+'  ·  '+p.id));
+  const status=node('span','diag-badge'+(diagnosed(d)?' ready':''),diagnosed(d)?'Situación descrita':'Pendiente de diagnóstico');sum.append(label,status);el.append(sum);
+  const content=node('div','diag-content'),left=node('div'),right=node('div');left.append(node('div','diag-col-head','AS-IS · CÓMO SE REALIZA HOY'));
+  const controls=node('div','diag-controls');
+  for(const [key,title,options] of [['mode','Método de trabajo actual',WORK_MODES],['issue','Principal dificultad',WORK_ISSUES],['priority','Prioridad para sistematizar',WORK_PRIORITIES]]){
+   const l=node('label','field');l.append(node('span','',title));const sel=node('select');sel.dataset.diagnosticId=p.id;sel.dataset.diagnosticField=key;
+   for(const x of options){const o=node('option','',x);o.value=x;sel.append(o)}sel.value=d[key];l.append(sel);controls.append(l);
+  }
+  const note=node('label','field');note.append(node('span','','Ejemplo real o condición especial (opcional)'));const ta=node('textarea');ta.maxLength=450;ta.value=d.note;ta.dataset.diagnosticId=p.id;ta.dataset.diagnosticField='note';ta.placeholder='Ej.: 3 personas actualizan el mismo Excel y el responsable aprueba por correo.';note.append(ta);controls.append(note);left.append(controls);
+  right.append(node('div','diag-col-head','TO-BE · FLUJO DIGITAL A DISEÑAR'));
+  const preview=node('div','diag-preview');preview.append(node('b','','Proceso digital propuesto'));preview.append(node('span','',p.flow||p.deliverable||'Configurar registros, reglas, responsables y seguimiento de este proceso.'));
+  preview.append(node('small','system-badge','Resultado previsto: '+(p.deliverable||'Registro trazable para el área')));right.append(preview);
+  content.append(left,right,node('p','diag-note','La situación actual es declarativa. INGENARI validará actividades, responsables, reglas, excepciones y evidencias antes del desarrollo.'));el.append(content);frag.append(el);
+ }
+ out.replaceChildren(frag);
+}
+
+function renderClient(){renderAreas();renderCatalog();renderPeople();for(const [f,k] of [['company','company'],['ruc','ruc'],['notes','notes']])id(f).value=app.draft.client[k]||'';renderSummary();id('client-meta').textContent=areas.length+' áreas · '+new Set(catalog().filter(isBusiness).map(p=>p.system)).size+' sistemas empresariales · '+catalog().filter(p=>isBusiness(p)&&isEnabled(p)).length+' procesos · complementos opcionales'}
+function validateDraft(){const errs=[];const d=app.draft;if(!d.client.company?.trim())errs.push('Indique la razón social de la empresa.');if(!d.requesters?.length)errs.push('Debe registrar al menos una persona responsable.');d.requesters.forEach((p,i)=>{if(!p.name?.trim())errs.push('Responsable '+(i+1)+': ingrese nombres y apellidos.');if(!p.email?.trim()&&!p.phone?.trim())errs.push('Responsable '+(i+1)+': indique correo o teléfono.');if(p.email?.trim()&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(p.email.trim()))errs.push('Responsable '+(i+1)+': correo no válido.')});if(!breakdown(d.selected).processes)errs.push('Seleccione por lo menos un proceso.');const error=id('client-errors');error.replaceChildren();if(errs.length){error.classList.remove('hide');for(const s of errs)error.append(node('div','error',s));return false}error.classList.add('hide');return true}
+function uid(){return 'SOL-'+localDay().replaceAll('-','')+'-'+Math.random().toString(36).slice(2,7).toUpperCase()}
+function snapshot(draft){return JSON.parse(JSON.stringify(draft))}
+function makeRequestDoc(){return {kind:'cotizador-solicitud',version:3,catalogVersion:CATALOG.version,id:uid(),createdAt:new Date().toISOString(),client:snapshot(app.draft.client),requesters:snapshot(app.draft.requesters),selected:[...app.draft.selected],diagnostics:snapshot(app.draft.diagnostics),snapshotPrices:Object.fromEntries(breakdown(app.draft.selected).items.map(p=>[p.id,p.subtotal])),status:'Recibida',adminNotes:'',adjustments:{},quoteNo:'',validDays:app.settings.validDays}}
+function clientMessage(text,ok=true){const er=id('client-errors');er.classList.remove('hide');er.replaceChildren(node('div',ok?'success':'error',text));er.scrollIntoView({block:'nearest',behavior:'smooth'})}
+function submitDraft(){if(!validateDraft())return;if(CONFIG.submitEndpoint)return sendRequest();const doc=makeRequestDoc();app.requests.unshift(doc);persist();jsonFile(doc,doc.id+'.json');clientMessage('Solicitud '+doc.id+' registrada en este navegador y descargada en JSON. Envíe ese archivo a INGENARI para que puedan revisarla desde otro equipo.');renderSummary();return doc}
+const blobBase64=blob=>new Promise((ok,fail)=>{const r=new FileReader();r.onload=()=>ok(String(r.result).split(',')[1]||'');r.onerror=()=>fail(r.error);r.readAsDataURL(blob)});
+let sending=false;
+async function sendRequest(){
+ if(sending)return;sending=true;const btn=id('client-submit'),label=btn.textContent;btn.disabled=true;btn.textContent='Enviando solicitud…';
+ const doc=makeRequestDoc();
+ try{
+  const pdf=pdfFor(doc,'solicitud');
+  const payload={kind:'cotizador-envio',version:1,request:doc,pdf:{name:pdf.name,base64:await blobBase64(pdf.blob)},website:id('hp-website')?.value||''};
+  const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),45000);
+  let res;try{res=await fetch(CONFIG.submitEndpoint,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload),redirect:'follow',signal:ctrl.signal})}finally{clearTimeout(timer)}
+  const out=await res.json().catch(()=>null);
+  if(!res.ok||!out||out.ok!==true)throw Error(out&&out.error?out.error:'respuesta '+res.status);
+  doc.sentAt=new Date().toISOString();app.requests.unshift(doc);persist();
+  clientMessage('Solicitud '+doc.id+' enviada a INGENARI junto con su proforma PDF. Le responderemos a los correos o teléfonos indicados. Puede descargar su propia copia con «Generar proforma PDF».');
+ }catch(e){
+  app.requests.unshift(doc);persist();jsonFile(doc,doc.id+'.json');
+  const addr=CONFIG.receiverEmail;
+  clientMessage('No se pudo enviar la solicitud automáticamente ('+(e.name==='AbortError'?'tiempo de espera agotado':String(e.message||e))+'). Se descargó el archivo '+doc.id+'.json: '+(addr?'envíelo a '+addr:'envíelo a INGENARI')+' junto con la proforma PDF.',false);
+ }finally{sending=false;btn.textContent=label;renderSummary()}
+}
+function makeReqValid(req){return req&&(req.kind==='cotizador-solicitud'||req.kind==='optirh-solicitud')&&typeof req.id==='string'&&req.id.length<80&&req.client&&typeof req.client.company==='string'&&Array.isArray(req.selected)&&Array.isArray(req.requesters)&&req.requesters.length>0&&req.requesters.length<=60&&req.selected.length<=180}
+function safeDoc(req,asBackup=false){
+ if(!makeReqValid(req))throw Error('El archivo no contiene una solicitud válida.');
+ const own=(v,max)=>String(v??'').slice(0,max);
+ const selected=[...getSelected(req.selected.filter(x=>typeof x==='string').slice(0,180))];
+ const client={company:own(req.client.company,120),ruc:own(req.client.ruc,20),notes:own(req.client.notes,600)};
+ if(!client.company.trim())throw Error('La solicitud no indica la empresa.');
+ const clean={kind:'cotizador-solicitud',version:3,catalogVersion:own(req.catalogVersion,40),id:own(req.id,80),createdAt:own(req.createdAt||new Date().toISOString(),40),client,
+  requesters:req.requesters.slice(0,60).map((r,i)=>({id:i+1,name:own(r?.name,120),position:own(r?.position,90),area:own(r?.area,90),email:own(r?.email,120),phone:own(r?.phone,35)})),
+  selected,diagnostics:{},status:asBackup&&['Recibida','En revisión','Cotizada','Cerrada'].includes(req.status)?req.status:'Recibida',
+  adminNotes:asBackup?own(req.adminNotes,1000):'',adjustments:{},snapshotPrices:{},clientPrices:{},quoteNo:asBackup?own(req.quoteNo,50):'',
+  validDays:asBackup?Math.min(120,Math.max(1,Number(req.validDays)||15)):app.settings.validDays||15};
+ if(req.diagnostics&&typeof req.diagnostics==='object'&&!Array.isArray(req.diagnostics))for(const [k,v] of Object.entries(req.diagnostics))if(/^[A-Z0-9-]+$/.test(k))clean.diagnostics[k]=cleanDiag(v);
+ const validated=(obj)=>{const res={};if(!obj||typeof obj!=='object'||Array.isArray(obj))return res;for(const [k,v] of Object.entries(obj))if(/^[A-Z0-9-]+$/.test(k)&&typeof v==='number'&&Number.isFinite(v)&&v>=0&&v<=100000000)res[k]=Math.round(v*100)/100;return res};
+ clean.clientPrices=validated(req.snapshotPrices);
+ const map=new Map(catalog().map(p=>[p.id,p]));
+ for(const key of selected){if(key===PLATFORM)continue;const p=map.get(key);if(p)clean.snapshotPrices[key]=price(p)}
+ if(selected.length&&map.has(PLATFORM))clean.snapshotPrices[PLATFORM]=price(map.get(PLATFORM));
+ if(asBackup){const stored=validated(req.snapshotPrices);for(const [k,v] of Object.entries(stored))clean.snapshotPrices[k]=v;clean.adjustments=validated(req.adjustments);if(req.clientPrices)clean.clientPrices=validated(req.clientPrices)}
+ return clean;
+}
+function requestProblems(req){
+ const map=new Map(catalog().map(p=>[p.id,p]));const bad=[];
+ const unique=getSelected(req.selected);if(!unique.size)bad.push('La solicitud no contiene procesos.');
+ for(const pid of unique){if(pid===PLATFORM){bad.push('La implementación inicial no es un proceso seleccionable.');continue}const p=map.get(pid);if(!p)bad.push('Proceso no disponible en catálogo: '+pid);else if(!isEnabled(p))bad.push('Proceso deshabilitado: '+pid+' - '+p.name)}
+ if([...unique].some(x=>isComplement(map.get(x)))&&![...unique].some(x=>isBusiness(map.get(x))))bad.push('Los complementos opcionales requieren al menos un proceso empresarial seleccionado.');for(const pid of unique){if(!map.has(pid))continue;const miss=[...requirementsOf(pid,map)].filter(x=>!unique.has(x));if(miss.length)bad.push(pid+' requiere también: '+miss.join(', '))}
+ if([...unique].some(x=>isBusiness(map.get(x)))&&(!map.has(PLATFORM)||!isEnabled(map.get(PLATFORM))))bad.push('La implementación inicial necesaria no está habilitada.');
+ return bad;
+}
+function differencesFromClient(req){
+ const diffs=[];for(const [pid,raw] of Object.entries(req.clientPrices||{})){const current=(req.snapshotPrices||{})[pid];if(current!==undefined&&Math.abs(toCents(raw)-toCents(current))>=1)diffs.push(pid)}return diffs;
+}
+function priceForRequest(req){return {...(req.snapshotPrices||{}),...(req.adjustments||{})}}
+function totalsForRequest(req){return breakdown(req.selected,priceForRequest(req))}
+function clientMail(){if(!validateDraft())return;const addr=CONFIG.receiverEmail||app.settings.senderEmail;if(!addr){notify('El correo corporativo de INGENARI aún no está configurado. Guarde el JSON y compártalo manualmente.',true);return}const d=app.draft;const t=breakdown(d.selected);const body=`Solicitamos cotización para ${d.client.company}.\nContacto: ${d.requesters.map(p=>p.name+' ('+(p.email||p.phone)+')').join(', ')}\nProcesos seleccionados: ${d.selected.join(', ')}\nTotal de proforma automática: ${money(t.total)}\n\nAdjuntamos manualmente el archivo JSON de la solicitud para su revisión.`;location.href='mailto:'+encodeURIComponent(addr)+'?subject='+encodeURIComponent('Solicitud de cotización · '+d.client.company)+'&body='+encodeURIComponent(body)}
+const CP1252={'€':128,'‚':130,'ƒ':131,'„':132,'…':133,'†':134,'‡':135,'ˆ':136,'‰':137,'Š':138,'‹':139,'Œ':140,'Ž':142,'‘':145,'’':146,'“':147,'”':148,'•':149,'–':150,'—':151,'˜':152,'™':153,'š':154,'›':155,'œ':156,'ž':158,'Ÿ':159};
+function as1252(t){let out='';for(const ch of String(t).replace(/[→⇒↔]/g,' - ').replace(/[≤≥]/g,'=')){const cp=ch.codePointAt(0);if(cp<32&&ch!=='\n'&&ch!=='\t'){continue}if(cp>=32&&cp<=126||cp>=160&&cp<=255)out+=String.fromCharCode(cp);else if(CP1252[ch]!==undefined)out+=String.fromCharCode(CP1252[ch]);else if(ch==='\n'||ch==='\t')out+=' ';else out+='?'}return out}
+function bytesLatin1(s){const out=new Uint8Array(s.length);for(let i=0;i<s.length;i++)out[i]=s.charCodeAt(i)&255;return out}
+function pdfEsc(t){return as1252(t).replace(/\\/g,'\\\\').replace(/\(/g,'\\(').replace(/\)/g,'\\)')}
+function measurePt(s,size,bold=false){const canvas=measurePt._c||(measurePt._c=document.createElement('canvas'));const ctx=canvas.getContext('2d');ctx.font=(bold?'bold ':'')+size+'px Helvetica,Arial,sans-serif';return ctx.measureText(String(s)).width}
+function wrap(s,max,size,bold=false){const words=String(s||'').replace(/[\r\n]+/g,' ').split(/\s+/).filter(Boolean);const lines=[];let line='';for(const w of words){const test=line?line+' '+w:w;if(measurePt(test,size,bold)<=max){line=test;continue}if(line)lines.push(line);if(measurePt(w,size,bold)<=max){line=w;continue}let chunk='';for(const ch of w){if(measurePt(chunk+ch,size,bold)>max&&chunk){lines.push(chunk);chunk=''}chunk+=ch}line=chunk}if(line)lines.push(line);return lines.length?lines:['']}
+function buildPdf(quote,doc,mode="solicitud"){
+ const W=595.28,H=841.89,L=43,R=43,C=W-L-R;
+ const NAV=[.059,.09,.165],DARK=[.043,.071,.125],GREEN=[.031,.569,.698],CYAN=[.024,.714,.831],MINT=[0,.878,.961],PALE=[.94,.975,.99],WHITE=[1,1,1],SOFT=[.39,.455,.545],BORDER=[.8,.86,.91],WARM=[.99,.975,.93];
+ const pages=[];let page=[],yy=0;
+ const f=n=>Number(n).toFixed(2),rgb=c=>c.map(f).join(' ');
+ const cmd=s=>page.push(s);
+ function rect(x,y,w,h,col){cmd(`${rgb(col)} rg ${f(x)} ${f(H-y-h)} ${f(w)} ${f(h)} re f`)}
+ function stroke(x,y,w,h,col=BORDER){cmd(`${rgb(col)} RG 0.6 w ${f(x)} ${f(H-y-h)} ${f(w)} ${f(h)} re S`)}
+ function line(x,y,w,col=BORDER,width=.7){cmd(`${rgb(col)} RG ${f(width)} w ${f(x)} ${f(H-y)} m ${f(x+w)} ${f(H-y)} l S`)}
+ function text(x,y,t,size=9,bold=false,col=NAV){cmd(`${rgb(col)} rg BT /${bold?'F2':'F1'} ${f(size)} Tf 1 0 0 1 ${f(x)} ${f(H-y)} Tm (${pdfEsc(t)}) Tj ET`)}
+ function lines(x,y,t,w,size=9,lh=12,bold=false,col=NAV){const arr=wrap(String(t||''),w,size,bold);arr.forEach((v,i)=>text(x,y+i*lh,v,size,bold,col));return arr.length*lh}
+
+ function brandMark(x0,y0,s){const k=Math.tan(-12*Math.PI/180),P=(u,v)=>`${f(x0+s*(u+2+k*(v-32)))} ${f(H-(y0+s*v))}`;
+  const poly=(pts,col)=>cmd(`${rgb(col)} rg ${rgb(col)} RG ${f(2*s)} w 1 j ${pts.map((p,i)=>P(p[0],p[1])+(i?' l':' m')).join(' ')} h B`);
+  const q=(a,c,b)=>[[a[0]+2/3*(c[0]-a[0]),a[1]+2/3*(c[1]-a[1])],[b[0]+2/3*(c[0]-b[0]),b[1]+2/3*(c[1]-b[1])],b];
+  const sp=[[13.5,2.5],[15.21,10.29],[23,12],[15.21,13.71],[13.5,21.5],[11.79,13.71],[4,12],[11.79,10.29],[13.5,2.5]];let d=`${rgb(CYAN)} rg ${P(...sp[0])} m`;
+  for(let i=0;i<8;i+=2){d+=' '+q(sp[i],sp[i+1],sp[i+2]).map(p=>P(...p)).join(' ')+' c'}cmd(d+' h f');
+  poly([[19,24],[30,24],[52,56],[41,56]],CYAN);poly([[8,24],[19,24],[19,56],[8,56]],NAV);poly([[41,8],[52,8],[52,56],[41,56]],NAV)}
+ function brandName(x0,y0,s){const el=document.querySelector('#brand-logo > path');if(!el){text(x0+75*s,y0+46*s,'ingenari',16,true,NAV);return}
+  const T=(u,v)=>`${f(x0+s*u)} ${f(H-(y0+s*v))}`;const tk=el.getAttribute('d').match(/[MLHVQCZ]|-?\d*\.?\d+(?:e-?\d+)?/gi);let i=0,cx=0,cy=0,sx=0,sy=0,out=[],c='';const n=()=>parseFloat(tk[i++]);
+  while(i<tk.length){if(/[A-Z]/i.test(tk[i]))c=tk[i++];
+   if(c==='M'){cx=n();cy=n();sx=cx;sy=cy;out.push(T(cx,cy)+' m');c='L'}else if(c==='L'){cx=n();cy=n();out.push(T(cx,cy)+' l')}
+   else if(c==='H'){cx=n();out.push(T(cx,cy)+' l')}else if(c==='V'){cy=n();out.push(T(cx,cy)+' l')}
+   else if(c==='Q'){const qx=n(),qy=n(),ex=n(),ey=n();out.push(`${T(cx+2/3*(qx-cx),cy+2/3*(qy-cy))} ${T(ex+2/3*(qx-ex),ey+2/3*(qy-ey))} ${T(ex,ey)} c`);cx=ex;cy=ey}
+   else if(c==='C'){const a=[n(),n(),n(),n(),n(),n()];out.push(`${T(a[0],a[1])} ${T(a[2],a[3])} ${T(a[4],a[5])} c`);cx=a[4];cy=a[5]}
+   else if(c==='Z'){out.push('h');cx=sx;cy=sy}else break}
+  cmd(`${rgb(NAV)} rg ${out.join(' ')} f`)}
+ function next(){if(page.length)pages.push(page);page=[];yy=84;rect(0,0,W,7,NAV);rect(0,7,W,2,CYAN);brandMark(L,18,.36);brandName(L,18,.36);text(L+92,36,'SISTEMATIZACION DE PROCESOS',8,true,SOFT);let tt=mode==='cotizacion'?'COTIZACION FORMAL':'PROFORMA REFERENCIAL';const tw=measurePt(tt,8,true);text(W-R-tw,36,tt,8,true,GREEN);line(L,53,C);text(L,69,'SISTEMAS PARA SISTEMATIZAR PROCESOS MANUALES',8,false,SOFT)}
+ function space(h){if(yy+h>H-67)next()}
+ function heading(title,desc=''){space(desc?55:36);yy+=12;text(L,yy,title,11.2,true,NAV);yy+=14;if(desc){yy+=lines(L,yy+3,desc,C,8.3,11,false,SOFT)+3}line(L,yy+9,C,BORDER);yy+=23}
+ function para(t,indent=0,size=8.8,col=SOFT){const height=Math.max(1,wrap(t,C-indent,size).length)*12+8;space(height);yy+=lines(L+indent,yy+9,t,C-indent,size,12,false,col)+8}
+ function badge(x,y,t,bg=PALE,fg=GREEN){const w=Math.min(250,measurePt(t,8,true)+24);rect(x,y,w,22,bg);text(x+12,y+15,t,8,true,fg);return w}
+ function kv(x,y,label,value,w){text(x,y,label.toUpperCase(),7.2,true,SOFT);return lines(x,y+16,value||'No indicado',w,9,12,true,NAV)}
+ const issueDate=(mode==='cotizacion'&&doc.issuedAt&&Number.isFinite(Date.parse(doc.issuedAt)))?new Date(doc.issuedAt):new Date();
+ const issue=issueDate.toLocaleDateString('es-PE',{day:'2-digit',month:'2-digit',year:'numeric'});
+ next();
+ // Opening statement: commercial, not a technical printout
+ space(174);rect(L,88,C,166,NAV);rect(L,88,7,166,MINT);
+ text(L+23,114,mode==='cotizacion'?'PROPUESTA ECONOMICA VALIDADA':'TU PROPUESTA DE DIGITALIZACION',8.5,true,MINT);
+ text(L+23,150,'MENOS EXCEL.',23,true,WHITE);text(L+23,179,'MAS CONTROL.',23,true,WHITE);
+ text(L+23,211,'FLUJOS DIGITALES VERIFICABLES.',11,true,MINT);
+ rect(L+305,132,1,89,[.25,.32,.45]);text(L+326,148,'INVERSION ESTIMADA',7.5,true,MINT);text(L+326,173,money(quote.total),13.5,true,WHITE);
+ lines(L+23,233,'Desarrollamos sistemas que convierten tareas manuales en procesos controlados.',C-50,8.6,11,false,WHITE);
+ yy=270;
+ heading('DEL TRABAJO MANUAL AL PROCESO DIGITAL','El objetivo es transformar tareas repetitivas y registros manuales, cuando existan, en flujos digitales con responsabilidades y evidencias claras.');
+ space(91);const gap=10,half=(C-gap)/2;rect(L,yy,half,83,WARM);rect(L+half+gap,yy,half,83,PALE);
+ text(L+13,yy+19,'SITUACION A EVALUAR',8.2,true,NAV);
+ lines(L+13,yy+35,'Hojas Excel aisladas, datos duplicados, seguimiento manual y riesgos de errores o acceso no autorizado.',half-26,8,11,false,SOFT);
+ text(L+half+gap+13,yy+19,'CAMBIO PROPUESTO',8.2,true,GREEN);
+ lines(L+half+gap+13,yy+35,'Flujos organizados, datos compartidos, permisos por rol y trazabilidad de operaciones segun cada sistema.',half-26,8,11,false,NAV);
+ yy+=96;
+ space(60);const fw=(C-20)/3;for(const [i,k,d] of [['01','Datos centralizados','Una referencia comun entre areas'],['02','Controles de acceso','Permisos y cambios registrados'],['03','Reportes utiles','Informacion para decisiones']]){const j=Number(i)-1,x=L+j*(fw+10);rect(x,yy,fw,53,PALE);text(x+10,yy+17,i,8,true,GREEN);text(x+35,yy+17,k,8,true,NAV);lines(x+10,yy+32,d,fw-20,7.1,10,false,SOFT)}yy+=69;
+ heading('DATOS DE LA SOLICITUD');
+ const companyLines=wrap(String(doc.client?.company||'No indicado'),half-25,9,true).length;const boxH=80+Math.max(0,companyLines-1)*12;space(boxH);rect(L,yy,C,boxH,PALE);
+ kv(L+14,yy+18,'Empresa solicitante',String(doc.client?.company||'No indicado'),half-25);
+ kv(L+half+20,yy+18,'RUC',String(doc.client?.ruc||'No indicado'),half-27);
+ kv(L+14,yy+53+Math.max(0,companyLines-1)*12,'Fecha de elaboracion',issue,half-25);
+ kv(L+half+20,yy+53+Math.max(0,companyLines-1)*12,'Tipo de documento',mode==='cotizacion'?'Cotizacion emitida por INGENARI':'Proforma automatica preliminar',half-27);
+ yy+=94;
+ if(mode==='cotizacion'){
+  const issuer=doc.issuer||{};space(37);text(L,yy+9,'EMITIDO POR',7.3,true,GREEN);text(L,yy+26,(issuer.senderCompany||'INGENARI')+(issuer.senderRuc?' | RUC: '+issuer.senderRuc:''),9,true,NAV);yy+=43;
+ }
+ space(172);heading('RESUMEN ECONOMICO DE LA PROPUESTA');
+ space(163);rect(L,yy,C,151,PALE);
+ const valRight=(label,amount,dy,strong=false)=>{
+   text(L+16,yy+dy,label,strong?8.6:8.2,strong,NAV);
+   const shown=money(amount);text(W-R-measurePt(shown,strong?10:9.3,true)-16,yy+dy,shown,strong?10:9.3,true,NAV);
+ };
+ valRight('Procesos seleccionados (sin IGV)',quote.processSubtotal,24);
+ valRight('Implementacion inicial de la base (una sola vez)',quote.platformSubtotal,47);
+ line(L+15,yy+59,C-30,BORDER);
+ valRight('SUBTOTAL / VALOR DE VENTA',quote.subtotal,77,true);
+ valRight('IGV (18 % del subtotal)',quote.tax,99);
+ rect(L,yy+112,C,39,NAV);
+ text(L+16,yy+136,mode==='cotizacion'?'TOTAL DE COTIZACION (CON IGV)':'TOTAL REFERENCIAL (CON IGV)',9.0,true,MINT);
+ text(W-R-measurePt(money(quote.total),17,true)-16,yy+138,money(quote.total),17,true,WHITE);
+ yy+=165;
+ space(38);text(L,yy+7,`${quote.processes} proceso${quote.processes===1?'':'s'} elegido${quote.processes===1?'':'s'}  |  ${quote.systems} sistema${quote.systems===1?'':'s'} funcional${quote.systems===1?'':'es'}`,8.4,true,GREEN);yy+=24;
+ para('La implementacion inicial es un componente tecnico compartido: estructura de datos, usuarios, permisos y configuracion comun. No es un proceso empresarial ni una tarifa mensual. Se cobra una sola vez por proyecto y puede revisarse si ya existe una base compatible.',0,8.2,SOFT);
+ para('Cada proceso figura con su importe sin IGV y con IGV. La implementacion base aparece en su propia linea, una sola vez, y el IGV se calcula sobre el valor de venta total de la propuesta.',0,8.2,SOFT);
+ // En el PDF se detallan los conceptos y el impuesto para cada línea, sin duplicar
+ // el costo común ya incluido en el precio final mostrado al cliente.
+ const grossByLine=new Map();let accruedNetCents=0;
+ for(const item of quote.items){const before=Math.round(accruedNetCents*(1+VAT));accruedNetCents+=toCents(item.subtotal);
+  grossByLine.set(item.id,(Math.round(accruedNetCents*(1+VAT))-before)/100);
+ }
+ if(accruedNetCents!==toCents(quote.subtotal)||[...grossByLine.values()].reduce((a,x)=>a+toCents(x),0)!==toCents(quote.total))throw Error('Detalle PDF no concilia con el total');
+ const primaryFunctional=quote.items.find(isBusiness);
+ // Breakdown by business area and system
+ heading('ALCANCE DE LA PROPUESTA','Organizacion: area funcional, sistema o componente y proceso. Importes individuales y subtotales de la propuesta.');
+ const dMap=doc.diagnostics||{};const diagnosedCount=quote.items.filter(p=>isBusiness(p)&&diagnosed(cleanDiag(dMap[p.id]))).length;
+ para('Levantamiento preliminar: '+diagnosedCount+' de '+quote.processes+' procesos descritos. Los importes incluyen una columna sin IGV y otra con IGV; la base inicial figura por separado al final.',0,8.3,GREEN);
+ for(const ar of areas){
+  const byArea=quote.items.filter(x=>x.area===ar.name&&x.id!==PLATFORM);if(!byArea.length)continue;
+  space(165);rect(L,yy,C,42,PALE);text(L+12,yy+17,ar.name.toUpperCase(),9,true,NAV);
+  const areaNet=money(round(byArea.reduce((n,x)=>n+x.subtotal,0)));
+  const areaGross=money(round(byArea.reduce((n,x)=>n+(grossByLine.get(x.id)||0),0)));
+  text(W-R-measurePt(areaNet+' sin IGV',8,true)-10,yy+16,areaNet+' sin IGV',8,true,GREEN);
+  text(W-R-measurePt(areaGross+' con IGV',8,true)-10,yy+32,areaGross+' con IGV',8,true,NAV);yy+=52;
+  const syscodes=[...new Set(byArea.filter(p=>p.id!==PLATFORM).map(p=>p.system))];
+  for(const code of syscodes){const group=byArea.filter(x=>x.system===code);
+   const isPrimarySys=false;
+   const netSys=money(round(group.reduce((n,x)=>n+x.subtotal,0)));
+   const grossSys=money(round(group.reduce((n,x)=>n+(grossByLine.get(x.id)||0),0)));
+   space(37);text(L+6,yy+7,(/^T\d{2}$/.test(code)?'Complemento opcional: ':code+'  |  ')+systemName(code),9.2,true,GREEN);
+   text(W-R-measurePt(netSys+' sin IGV',8,true)-7,yy+5,netSys+' sin IGV',8,true,SOFT);
+   text(W-R-measurePt(grossSys+' con IGV',8,true)-7,yy+18,grossSys+' con IGV',8,true,NAV);
+   yy+=27;line(L+5,yy,C-10,BORDER);
+   for(const [i,p] of group.entries()){
+     const detail=p.flow||p.deliverable||'Proceso incluido en el alcance seleccionado.';
+     const diag=cleanDiag(doc.diagnostics?.[p.id]);
+     const asis='HOY: '+(diag.mode==='Por definir'?'Por validar':diag.mode)+(diag.issue==='Por definir'?'':'. Dificultad: '+diag.issue)+(diag.priority==='Por definir'?'':'. Prioridad: '+diag.priority)+'.';
+     const target='FLUJO DIGITAL: '+detail;
+     const note=diag.note?'CONTEXTO: '+diag.note:'';
+     const namelines=wrap(p.name,C-142,8.8,true),aslines=wrap(asis,C-148,7.8),detailLines=wrap(target,C-148,7.8),noteLines=note?wrap(note,C-148,7.5):[];
+     const h=Math.max(71,namelines.length*12+aslines.length*10+detailLines.length*10+noteLines.length*10+22);
+     space(h+8);if(i%2===0)rect(L+5,yy,C-10,h, [.973,.98,.988]);
+     let dy=yy+14;dy+=lines(L+14,dy,p.name,C-150,8.8,12,true,NAV)+3;
+     dy+=lines(L+14,dy,asis,C-148,7.8,10,false,SOFT)+2;
+     dy+=lines(L+14,dy,target,C-148,7.8,10,false,GREEN);
+     if(note)dy+=lines(L+14,dy+1,note,C-148,7.5,10,false,SOFT);
+     const netText=money(p.subtotal),grossText=money(grossByLine.get(p.id)||0);
+     text(W-R-measurePt('Sin IGV: '+netText,7.5,true)-9,yy+17,'Sin IGV: '+netText,7.5,true,SOFT);
+     text(W-R-measurePt('Con IGV: '+grossText,7.5,true)-9,yy+31,'Con IGV: '+grossText,7.5,true,GREEN);
+     yy+=h+5;
+   }
+   
+   yy+=13;
+  }
+ }
+ if(quote.platformIncluded){
+  space(160);
+  heading('IMPLEMENTACION BASE (UNA SOLA VEZ)');
+  const net=money(quote.platformSubtotal),gross=money(grossByLine.get(PLATFORM)||0);
+  space(78);rect(L,yy,C,68,PALE);text(L+14,yy+19,'Implementacion inicial de base tecnologica',9.5,true,NAV);
+  text(L+14,yy+37,'Configuracion inicial, datos, usuarios y permisos. Incluida una sola vez.',8,false,SOFT);
+  text(W-R-measurePt('Sin IGV: '+net,8.2,true)-12,yy+20,'Sin IGV: '+net,8.2,true,GREEN);
+  text(W-R-measurePt('Con IGV: '+gross,8.2,true)-12,yy+40,'Con IGV: '+gross,8.2,true,NAV);
+  yy+=82;
+  para('Se agrega una sola vez al seleccionar el primer proceso, sin importar cuantos sistemas se contraten. Su importe ya esta sumado en el resumen economico; este detalle no incrementa nuevamente el total.',0,8.2,GREEN);
+ }
+ space(92);heading('PERSONAS RESPONSABLES');
+ for(const [i,r] of (doc.requesters||[]).entries()){
+  const title=(i+1)+'. '+String(r.name||'Responsable no indicado'),line1=[r.position,r.area].filter(Boolean).join(' | '),line2=[r.email,r.phone].filter(Boolean).join(' · ');
+  const h=22+Math.max(0,wrap(line1,C-30,8).length*10)+Math.max(0,wrap(line2,C-30,8).length*10)+10;space(h);
+  text(L+9,yy+11,title,9,true,NAV);let dy=yy+26;if(line1)dy+=lines(L+9,dy,line1,C-30,8,10,false,SOFT);if(line2)dy+=lines(L+9,dy+2,line2,C-30,8,10,false,SOFT);yy+=h;line(L+5,yy,C-10,BORDER);yy+=11;
+ }
+ if(mode==='cotizacion'){
+  heading('VALIDEZ Y CONDICIONES');
+  para('Cotizacion No.: '+(doc.quoteNo||'Pendiente')+' | Validez: '+(doc.validDays||15)+' dias calendario desde la emision. La aceptacion contractual requiere confirmacion expresa de ambas partes.',0,8.6,NAV);
+ }else{heading('ESTADO DE LA PROPUESTA');para('Documento referencial generado por el cliente. INGENARI debe validar el alcance y emitir una cotizacion formal antes de iniciar compromisos.',0,8.6,NAV)}
+ const terms=[
+  'El metodo actual y las dificultades declaradas por el cliente son preliminares; se verificaran con evidencia AS-IS y se aprobara un flujo TO-BE por proceso antes de construir.',
+  'Los procesos seleccionados deben detallarse y validarse en una matriz funcional antes de contratar. No se incluyen automaticamente funcionalidades no seleccionadas.',
+  'Los controles de seguridad (roles, accesos, trazabilidad y respaldos) deben precisarse y verificarse en el diseno de la solucion contratada.',
+  'Integraciones externas (SUNAT, bancos, SEACE, correo), licencias, hosting y dispositivos requieren factibilidad y acuerdo especifico.',
+  'Algunos procesos requieren otros previos; la seleccion incluye automaticamente esos requisitos y los muestra en el detalle.',
+   'La implementacion base se cobra una sola vez por proyecto y figura en su propia linea; los importes del portal y de este PDF muestran el IGV de forma explicita. Hosting, licencias y terceros se presupuestan aparte.'
+ ];
+ for(const t of terms){const h=Math.max(1,wrap(t,C-20,8.2).length)*11+12;space(h);text(L+2,yy+9,'•',9,true,GREEN);yy+=lines(L+17,yy+9,t,C-19,8.2,11,false,SOFT)+12}
+ if(doc.client?.notes?.trim()){heading('OBSERVACIONES DEL CLIENTE');para(doc.client.notes,0,8.6,NAV)}
+ if(mode==='cotizacion'&&doc.adminNotes?.trim()){heading('PRECISIONES DE INGENARI');para(doc.adminNotes,0,8.6,NAV)}
+ if(mode==='cotizacion'&&doc.issuer?.terms?.trim()){heading('CONDICIONES ADICIONALES');para(doc.issuer.terms,0,8.6,NAV)}
+ space(58);rect(L,yy,C,48,PALE);text(L+13,yy+18,'INGENARI  |  SISTEMATIZAR PARA GESTIONAR MEJOR',9,true,GREEN);lines(L+13,yy+33,'Una solucion enfocada en sustituir tareas manuales por procesos digitales verificables.',C-26,8,11,false,SOFT);yy+=58;
+ pages.push(page);
+ const totalPages=pages.length;
+ for(let i=0;i<totalPages;i++){const pg=pages[i],cmdLine=`${rgb(SOFT)} rg BT /F1 7.5 Tf 1 0 0 1 ${f(L)} ${f(33)} Tm (${pdfEsc(mode==='cotizacion'?'INGENARI | Cotizacion comercial':'INGENARI | Proforma para revision')}) Tj ET`;
+  pg.push(`${rgb(BORDER)} RG .5 w ${f(L)} 49 m ${f(W-R)} 49 l S`);pg.push(cmdLine);pg.push(`${rgb(SOFT)} rg BT /F1 7.5 Tf 1 0 0 1 ${f(W-R-42)} ${f(33)} Tm (${pdfEsc((i+1)+' / '+totalPages)}) Tj ET`)}
+ const objects=[null],addobj=s=>{objects.push(s);return objects.length-1};const catId=addobj('<< /Type /Catalog /Pages @P@ 0 R >>'),pagesId=addobj('');const normal=addobj('<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>'),bold=addobj('<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>');const ids=[];
+ for(const pg of pages){const data=pg.join('\n')+'\n';const sid=addobj('<< /Length '+bytesLatin1(data).length+' >>\nstream\n'+data+'endstream');ids.push(addobj(`<< /Type /Page /Parent ${pagesId} 0 R /MediaBox [0 0 ${f(W)} ${f(H)}] /Resources << /Font << /F1 ${normal} 0 R /F2 ${bold} 0 R >> >> /Contents ${sid} 0 R >>`))}
+ objects[catId]=objects[catId].replace('@P@',String(pagesId));objects[pagesId]=`<< /Type /Pages /Kids [${ids.map(i=>i+' 0 R').join(' ')}] /Count ${ids.length} >>`;
+ let result='%PDF-1.4\n%\xE2\xE3\xCF\xD3\n';const offsets=[0];for(let i=1;i<objects.length;i++){offsets[i]=bytesLatin1(result).length;result+=`${i} 0 obj\n${objects[i]}\nendobj\n`};const xref=bytesLatin1(result).length;result+=`xref\n0 ${objects.length}\n0000000000 65535 f \n`;for(let i=1;i<objects.length;i++)result+=String(offsets[i]).padStart(10,'0')+' 00000 n \n';result+=`trailer\n<< /Size ${objects.length} /Root ${catId} 0 R >>\nstartxref\n${xref}\n%%EOF`;return new Blob([bytesLatin1(result)],{type:'application/pdf'});
+}
+function pdfFor(doc,mode){if(mode==='cotizacion')doc={...doc,issuer:{...app.settings}};let quote=mode==='cotizacion'?totalsForRequest(doc):breakdown(doc.selected,doc.snapshotPrices||{});const blob=buildPdf(quote,doc,mode);const slug=String(doc.client.company||'Empresa').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^A-Za-z0-9]+/g,'_').slice(0,36);return {blob,name:`${mode==='cotizacion'?'Cotizacion_INGENARI':'Proforma_INGENARI'}_${slug}_${localDay()}.pdf`}}
+function downloadPdfFor(doc,mode){const pdf=pdfFor(doc,mode);saveFile(pdf.blob,pdf.name)}
+function bind(){id('nav-client').addEventListener('click',()=>viewTo('client'));
+ id('area-tabs').addEventListener('click',e=>{const b=e.target.closest('[data-area]');if(b){area=b.dataset.area;renderAreas();renderCatalog()}});
+ id('catalog').addEventListener('change',e=>{const ch=e.target.closest('[data-process]');if(!ch)return;const set=getSelected(app.draft.selected);const pid=ch.dataset.process,proc=catalog().find(p=>p.id===pid);if(isComplement(proc)&&ch.checked&&!breakdown([...set]).systems){ch.checked=false;notify('Seleccione al menos un proceso empresarial antes de agregar un complemento.',true);return;}if(ch.checked){const before=new Set(set),next=withRequirements([...set,pid]),added=next.filter(x=>x!==pid&&!before.has(x));for(const x of next)set.add(x);if(added.length)notify('También se agregaron sus requisitos: '+added.map(nameOf).join(', ')+'.')}else{const deps=dependentsIn(pid,[...set]);set.delete(pid);for(const x of deps)set.delete(x);if(deps.length)notify('También se quitaron los procesos que dependen de él: '+deps.map(nameOf).join(', ')+'.')}const prev=[...set];app.draft.selected=eligibleSelection(prev);const dropped=prev.filter(x=>!app.draft.selected.includes(x));if(dropped.length)notify('Se quitaron complementos sin proceso empresarial: '+dropped.map(nameOf).join(', ')+'.');persist();renderCatalog();renderSummary()});
+ id('catalog').addEventListener('click',e=>{const b=e.target.closest('[data-select-system]');if(!b)return;if(/^T\d{2}$/.test(b.dataset.selectSystem)&&!breakdown(app.draft.selected).systems){notify('Los complementos requieren antes un proceso empresarial.',true);return;}const procs=catalog().filter(p=>p.system===b.dataset.selectSystem&&p.id!==PLATFORM&&isEnabled(p));const sel=getSelected(app.draft.selected),on=procs.every(p=>sel.has(p.id));let msg='';if(on){const ids=new Set(procs.map(p=>p.id)),deps=new Set();for(const p of procs)for(const d of dependentsIn(p.id,[...sel]))if(!ids.has(d))deps.add(d);for(const x of [...ids,...deps])sel.delete(x);if(deps.size)msg='También se quitaron los procesos que dependen de este sistema: '+[...deps].map(nameOf).join(', ')+'.'}else{const before=new Set(sel),next=withRequirements([...sel,...procs.map(p=>p.id)]),extra=next.filter(x=>!before.has(x)&&!procs.some(p=>p.id===x));for(const x of next)sel.add(x);if(extra.length)msg='También se agregaron requisitos de otros sistemas: '+extra.map(nameOf).join(', ')+'.'}app.draft.selected=eligibleSelection([...sel]);if(msg)notify(msg);persist();renderCatalog();renderSummary()});
+ id('search').addEventListener('input',e=>{query=e.target.value;renderCatalog()});id('clear-selected').addEventListener('click',()=>{app.draft.selected=[];persist();renderCatalog();renderSummary()});
+ for(const fld of ['company','ruc','notes'])id(fld).addEventListener('input',e=>{app.draft.client[fld]=e.target.value;persist()});
+ id('add-person').addEventListener('click',()=>{if(app.draft.requesters.length>=60)return;const next=Math.max(0,...app.draft.requesters.map(x=>Number(x.id)||0))+1;app.draft.requesters.push({id:next,name:'',position:'',area:'',email:'',phone:''});persist();renderPeople()});
+ id('diagnosis-list').addEventListener('input',e=>{const x=e.target.closest('[data-diagnostic-id]');if(!x)return;const pid=x.dataset.diagnosticId,key=x.dataset.diagnosticField;if(!['mode','issue','priority','note'].includes(key))return;const d=app.draft.diagnostics[pid]||(app.draft.diagnostics[pid]={});d[key]=x.value;persist();const n=breakdown(app.draft.selected).items.filter(isBusiness),ready=n.filter(p=>diagnosed(cleanDiag(app.draft.diagnostics[p.id]))).length;id('diagnosis-count').textContent=ready+' de '+n.length+' procesos descritos';const parent=x.closest('.diag-card'),b=parent?.querySelector('.diag-badge');if(b){const yes=diagnosed(cleanDiag(d));b.textContent=yes?'Situación descrita':'Pendiente de diagnóstico';b.classList.toggle('ready',yes)}});
+ id('diag-collapse').addEventListener('click',()=>document.querySelectorAll('.diag-card[open]').forEach(x=>x.open=false));
+ id('people').addEventListener('click',e=>{const b=e.target.closest('[data-remove-person]');if(!b)return;app.draft.requesters=app.draft.requesters.filter(r=>String(r.id)!==b.dataset.removePerson);persist();renderPeople()});
+ id('people').addEventListener('input',e=>{const input=e.target.closest('[data-person-field]');if(!input)return;const r=app.draft.requesters.find(x=>String(x.id)===input.dataset.personId);if(r){r[input.dataset.personField]=input.value;persist()}});
+ id('client-pdf').addEventListener('click',()=>{if(!validateDraft())return;downloadPdfFor({...app.draft,id:'',client:app.draft.client,requesters:app.draft.requesters,diagnostics:app.draft.diagnostics},'solicitud')});id('client-submit').addEventListener('click',submitDraft);id('client-email').addEventListener('click',clientMail);
+}
+validateCatalog();load();app.draft.selected=eligibleSelection(withRequirements(app.draft.selected));bind();document.querySelectorAll('.catalog-version').forEach(x=>x.textContent=CATALOG.version);if(CONFIG.submitEndpoint){id('client-submit').textContent='Enviar solicitud y proforma a INGENARI';id('client-email').classList.add('hide')}else if(!(CONFIG.receiverEmail||app.settings.senderEmail))id('client-email').classList.add('hide');viewTo('client');
+</script>
+</body></html>
