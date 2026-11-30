@@ -405,7 +405,7 @@ async function sendRequest(){
   clientMessage('No se pudo enviar la solicitud automáticamente ('+(e.name==='AbortError'?'tiempo de espera agotado':String(e.message||e))+'). Se descargó el archivo '+doc.id+'.json: '+(addr?'envíelo a '+addr:'envíelo a INGENARI')+' junto con la proforma PDF.',false);
  }finally{sending=false;btn.textContent=label;renderSummary()}
 }
-function makeReqValid(req){return req&&(req.kind==='cotizador-solicitud'||req.kind==='optirh-solicitud')&&typeof req.id==='string'&&req.id.length<80&&req.client&&typeof req.client.company==='string'&&Array.isArray(req.selected)&&Array.isArray(req.requesters)&&req.requesters.length>0&&req.requesters.length<=60&&req.selected.length<=180}
+function makeReqValid(req){return req&&(req.kind==='cotizador-solicitud')&&typeof req.id==='string'&&req.id.length<80&&req.client&&typeof req.client.company==='string'&&Array.isArray(req.selected)&&Array.isArray(req.requesters)&&req.requesters.length>0&&req.requesters.length<=60&&req.selected.length<=180}
 function safeDoc(req,asBackup=false){
  if(!makeReqValid(req))throw Error('El archivo no contiene una solicitud válida.');
  const own=(v,max)=>String(v??'').slice(0,max);
